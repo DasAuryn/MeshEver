@@ -1,0 +1,7 @@
+"map.radio_node" = "Appareil %@ · %@";
+"map.radio" = "Radio";
+"map.own_radio" = "Votre appareil radio";
+"map.last_seen" = "Dernière réception : %@";
+"map.unknown_time" = "Heure de réception inconnue";
+
+"notification.new_message" = "Nouveau message";

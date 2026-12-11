@@ -1,0 +1,10 @@
+Material Icons
+Copyright 2019 Google LLC. All Rights Reserved.
+
+Flutter supplies MaterialIcons-Regular.otf with the Creative Commons
+Attribution 4.0 International license. The full license is in LICENSE.
+Flutter subsets the font in release builds to include the icons used by the app.
+
+License: https://creativecommons.org/licenses/by/4.0/
+Font and license from the Flutter SDK:
+https://storage.googleapis.com/flutter_infra_release/flutter/fonts/3012db47f3130e62f7cc0beabff968a33cbec8d8/fonts.zip

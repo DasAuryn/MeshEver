@@ -1,0 +1,3 @@
+"NSBluetoothAlwaysUsageDescription" = "MeshEver utilise le Bluetooth pour connecter des appareils Meshtastic et MeshCore, recevoir des messages et les transmettre entre les appareils connectés, y compris en arrière-plan.";
+
+"NSLocationWhenInUseUsageDescription" = "MeshEver utilise la position de votre iPhone lorsque vous choisissez de définir une position fixe pour un appareil radio.";

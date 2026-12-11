@@ -1,0 +1,7 @@
+"map.radio_node" = "Gerät %@ · %@";
+"map.radio" = "Funkgerät";
+"map.own_radio" = "Eigenes Funkgerät";
+"map.last_seen" = "Zuletzt gehört: %@";
+"map.unknown_time" = "Empfangszeit unbekannt";
+
+"notification.new_message" = "Neue Nachricht";

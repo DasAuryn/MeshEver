@@ -1,0 +1,7 @@
+<resources>
+    <string name="notification_channel_messages">Chat messages</string>
+    <string name="notification_new_message">New message</string>
+    <string name="notification_channel_connection">Radio connections</string>
+    <string name="notification_connection_title">MeshEver radios are active</string>
+    <string name="notification_connection_text">Receiving messages and maintaining radio connections.</string>
+</resources>

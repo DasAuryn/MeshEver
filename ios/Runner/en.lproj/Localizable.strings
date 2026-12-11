@@ -1,0 +1,7 @@
+"map.radio_node" = "Radio %@ · %@";
+"map.radio" = "Radio";
+"map.own_radio" = "Own radio";
+"map.last_seen" = "Last heard: %@";
+"map.unknown_time" = "Reception time unknown";
+
+"notification.new_message" = "New message";

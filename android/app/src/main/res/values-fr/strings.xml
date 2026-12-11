@@ -1,0 +1,7 @@
+<resources>
+    <string name="notification_channel_messages">Messages de discussion</string>
+    <string name="notification_new_message">Nouveau message</string>
+    <string name="notification_channel_connection">Connexions radio</string>
+    <string name="notification_connection_title">Les radios MeshEver sont actives</string>
+    <string name="notification_connection_text">Réception des messages et maintien des connexions radio.</string>
+</resources>

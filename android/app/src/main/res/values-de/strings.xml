@@ -1,0 +1,7 @@
+<resources>
+    <string name="notification_channel_messages">Chat-Nachrichten</string>
+    <string name="notification_new_message">Neue Nachricht</string>
+    <string name="notification_channel_connection">Funkverbindungen</string>
+    <string name="notification_connection_title">MeshEver-Funkgeräte sind aktiv</string>
+    <string name="notification_connection_text">Nachrichtenempfang und Funkverbindungen sind aktiv.</string>
+</resources>

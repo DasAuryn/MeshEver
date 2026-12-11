@@ -1,0 +1,1192 @@
+{
+  "@@locale": "en",
+  "bleDiagnosticsTitle": "BLE diagnostics",
+  "bleDiagnosticsDescription": "View connection steps and technical errors here. Copy the diagnostics and send them to support.",
+  "bleDiagnosticsPrivacy": "PINs, keys and message contents are not recorded.",
+  "bleDiagnosticsEmpty": "No connection attempt yet. Start a connection to this MeshCore radio to record diagnostics.",
+  "bleDiagnosticsCopy": "Copy diagnostics",
+  "bleDiagnosticsCopied": "BLE diagnostics copied.",
+  "appSettings": "Settings",
+  "appLanguage": "Language",
+  "appSystemLanguage": "System language",
+  "appLanguageSaveFailed": "Could not save the language.",
+  "appSourceCode": "Source code on GitHub",
+  "appPrivacyPolicy": "Privacy policy",
+  "appTerms": "Terms of use",
+  "appLinkFailed": "The link could not be opened.",
+  "appGpsNavigation": "Find GPS & position under Devices → the connected radio’s settings button.",
+  "chatConversations": "Conversations",
+  "chatSearch": "Search",
+  "chatSearchMessages": "Search messages or senders",
+  "chatSearchConversations": "Search channels, names or messages",
+  "chatNoSearchResults": "No results",
+  "chatMessagesCount": "{count, plural, =0{No messages} =1{1 message} other{{count} messages}}",
+  "chatNewConversation": "No messages yet",
+  "chatConfirmed": "Confirmed",
+  "chatUnconfirmed": "Unconfirmed",
+  "chatSenderCount": "{name}: {count}",
+  "chatClearSearch": "Close search",
+  "chatConversationRadio": "Conversations · {slot}",
+  "chatSavedDirect": "Direct chats",
+  "@chatMessagesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@chatSenderCount": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@chatConversationRadio": {
+    "placeholders": {
+      "slot": {
+        "type": "String"
+      }
+    }
+  },
+  "chatSenderCounts": "Messages by sender",
+  "bridgeAlreadyForwarded": "Already forwarded by a bridge.",
+  "bridgeOtherRelayHeard": "Another bridge was heard; duplicate forwarding cancelled.",
+  "bridgePrivateChannelsHint": "The bridge connects only private channels with their own key. Public and unverified channels cannot be selected.",
+  "bridgeNoPrivateChannel": "No private channel available",
+  "bridgePrivateChannelsRequired": "The bridge requires a private channel with its own key on both devices.",
+  "bridgePrivacyChanged": "The channel is public or unverified; the bridge has stopped.",
+  "bridgeSavedRequiresPrivate": "Bridge stopped: both channels must use private encryption.",
+  "corePrimaryChannel": "Primary Channel",
+  "coreChannel": "Channel {index}",
+  "@coreChannel": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "coreSavedChannel": "Saved channel {index}",
+  "@coreSavedChannel": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "homeConnectedRadios": "Connected radios",
+  "homeAbout": "About MeshEver",
+  "homeAboutDescription": "Meshtastic and MeshCore over Bluetooth.",
+  "homeDevices": "Devices",
+  "homeNodes": "Nodes",
+  "homeChat": "Chat",
+  "homeBridge": "Bridge",
+  "homeMap": "Map",
+  "homeConnectionsEyebrow": "YOUR CONNECTIONS",
+  "homeConnectionsTitle": "Your radios.\nOne shared chat.",
+  "homeConnectionsIntro": "Connect up to three Meshtastic or MeshCore radios at the same time. All features are free.",
+  "homeBluetoothHint": "Enable Bluetooth on your phone and radio. Each radio uses its own slot.",
+  "homeReadyToConnect": "Ready to connect",
+  "homeChannels": "Channels",
+  "homeOpenChat": "Open chat",
+  "homeDeviceSettings": "Device settings",
+  "homeDisconnect": "Disconnect",
+  "homeConnectingButton": "Connecting…",
+  "homeConnectDevice": "Connect device",
+  "homeReconnect": "Reconnect",
+  "homeStopReconnect": "Stop reconnecting",
+  "homeChooseOtherDevice": "Choose another device",
+  "homeBridgeRestoring": "Restoring bridge",
+  "homeBridgeOff": "Bridge off",
+  "homeBridgeActive": "Bridge active · A ↔ B",
+  "homeBridgeWaiting": "Waiting for both radios",
+  "homeBridgeEyebrow": "YOUR BRIDGE",
+  "homeBridgeTitle": "Two networks.\nBoth directions.",
+  "homeBridgeIntro": "New messages are forwarded between the selected private channels on both radios.",
+  "homeBridgeConnectHint": "Connect both radios to start the bridge.",
+  "homeGoToDevices": "Go to devices",
+  "homeBridgeEditHint": "Turn off the bridge to change channels.",
+  "homeBridgeBackgroundHint": "The bridge remains active in the background and while the screen is locked. Reopen MeshEver after closing it manually in the app switcher. The source is added to forwarded messages; oversized texts, direct messages and MQTT messages are not forwarded.",
+  "homeBridgeTimeHint": "The operating system may limit background execution. Skipped and unconfirmed handoffs appear in the history; they are not resent automatically.",
+  "homeDropped": "Skipped",
+  "homeBridgeHistoryEyebrow": "RECENT FORWARDS",
+  "homeBridgeHistoryEmpty": "New forwards and skipped messages will appear here.",
+  "homeHandoffComplete": "Handed to radio",
+  "homeHandoffFailed": "Handoff failed",
+  "homeNotConnected": "Not connected",
+  "homeChannel": "Channel",
+  "homeNoChannelAvailable": "No channel available",
+  "homeSearchNodes": "Search name or node ID",
+  "homeNoMatch": "No results",
+  "homeNoNodes": "No nodes yet",
+  "homeNodeSearchHint": "Try another name or node ID.",
+  "homeKnownNodesHint": "Nodes known to your radio will appear here.",
+  "homeNoChannelYet": "No channel yet",
+  "homeDirectMessage": "Direct message",
+  "homeBackToChannels": "Back to channels",
+  "homeOfflineHistory": "Saved history · Connect a device to send",
+  "homeSavedDirectChats": "Saved direct chats",
+  "homeFirstMessageTitle": "Ready for your first message",
+  "homeSelectSavedChatHint": "Choose a conversation to read its saved messages.",
+  "homeChannelMessagesHint": "New messages on the selected channel will appear here.",
+  "homeChooseDirectChat": "Choose a direct chat",
+  "homeMessagePlaceholder": "Write a message…",
+  "homeDeviceNotConnected": "Device not connected",
+  "homeSendMessage": "Send message",
+  "homeChooseRadio": "Choose a radio",
+  "homePairingHint": "Keep your radio switched on and nearby. The operating system will ask for a PIN if needed.",
+  "homeScanning": "Scanning…",
+  "homeNearbyDevices": "Nearby devices",
+  "homeScanAgain": "Scan again",
+  "homeNoRadioFound": "No radio found yet",
+  "homeScanEmptyHint": "Check that Bluetooth is enabled on the radio and that it is not already connected to another app.",
+  "homeAlreadyAssigned": "Already assigned to a slot",
+  "homeUnknownProtocol": "Unknown protocol",
+  "homeNodeIdEyebrow": "NODE ID",
+  "homeYourConnectedRadio": "Your connected radio",
+  "homePositionEyebrow": "POSITION",
+  "homeClose": "Close",
+  "homeMessageAction": "Message",
+  "homeDismissNotice": "Dismiss notice",
+  "homeRestoringConnection": "Reconnecting…",
+  "homeWaitingRadio": "Waiting for radio…",
+  "homeConnectedBluetooth": "Connected over Bluetooth",
+  "homeChooseNearbyRadio": "Choose a radio nearby.",
+  "homeSavedRadioConnecting": "Reconnecting to the saved radio.",
+  "homeAutoReconnectHint": "Will reconnect automatically when the radio is available.",
+  "homeSavedRadioHint": "Saved radio. You can reconnect directly.",
+  "homeConnectionStarting": "Connecting…",
+  "homeDeviceSyncing": "Synchronizing device…",
+  "homeConnected": "Connected",
+  "homeConnectionError": "Connection error",
+  "homeLastSeenUnknown": "Last seen: unknown",
+  "homeLastSeenNow": "Seen just now",
+  "homeDeviceSlot": "{slot}",
+  "@homeDeviceSlot": {
+    "placeholders": {
+      "slot": {
+        "type": "String"
+      }
+    }
+  },
+  "homeDeviceProtocol": "{slot} · {protocol}",
+  "@homeDeviceProtocol": {
+    "placeholders": {
+      "slot": {
+        "type": "String"
+      },
+      "protocol": {
+        "type": "String"
+      }
+    }
+  },
+  "homeScannerEyebrow": "{slot} · {protocol}",
+  "@homeScannerEyebrow": {
+    "placeholders": {
+      "slot": {
+        "type": "String"
+      },
+      "protocol": {
+        "type": "String"
+      }
+    }
+  },
+  "homeConnectForNodes": "Connect {slot} to see its nodes.",
+  "@homeConnectForNodes": {
+    "placeholders": {
+      "slot": {
+        "type": "String"
+      }
+    }
+  },
+  "homeYourRadioId": "Your radio · {id}",
+  "@homeYourRadioId": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "homeMessageTo": "Message {name}",
+  "@homeMessageTo": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeConversationHint": "Your conversation with {name} starts here.",
+  "@homeConversationHint": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeConnectForMessages": "Connect {slot} to send and receive messages.",
+  "@homeConnectForMessages": {
+    "placeholders": {
+      "slot": {
+        "type": "String"
+      }
+    }
+  },
+  "homeViaRadio": "Via {slot} · {protocol}",
+  "@homeViaRadio": {
+    "placeholders": {
+      "slot": {
+        "type": "String"
+      },
+      "protocol": {
+        "type": "String"
+      }
+    }
+  },
+  "homeByteCount": "{count}/{limit} bytes",
+  "@homeByteCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "homeSavedChatId": "{id} · Saved chat",
+  "@homeSavedChatId": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "homeLastSeenMinutes": "{count, plural, one {Seen {count} minute ago} other {Seen {count} minutes ago}}",
+  "@homeLastSeenMinutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeLastSeenHours": "{count, plural, one {Seen {count} hour ago} other {Seen {count} hours ago}}",
+  "@homeLastSeenHours": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeLastSeenDays": "{count, plural, one {Seen {count} day ago} other {Seen {count} days ago}}",
+  "@homeLastSeenDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeRadioScanDetails": "{protocol} · {rssi} dBm",
+  "@homeRadioScanDetails": {
+    "placeholders": {
+      "protocol": {
+        "type": "String"
+      },
+      "rssi": {
+        "type": "int"
+      }
+    }
+  },
+  "homeRadioScanMismatch": "{protocol} · {rssi} dBm\nA different protocol is selected",
+  "@homeRadioScanMismatch": {
+    "placeholders": {
+      "protocol": {
+        "type": "String"
+      },
+      "rssi": {
+        "type": "int"
+      }
+    }
+  },
+  "homeYou": "You",
+  "bridgeRoutesIntro": "Choose the connections that should exchange messages. Each bridge works in both directions.",
+  "nodeDetailsProtocol": "Protocol: {protocol}",
+  "nodeDetailsRadio": "Radio: {name}",
+  "nodeDetailsLastSeen": "Last seen: {time}",
+  "nodeDetailsPositionUnknown": "No GPS position is known for this node.",
+  "mapDeviceNodeCount": "{count, plural, =1{{name} · 1 node} other{{name} · {count} nodes}}",
+  "@nodeDetailsProtocol": {
+    "placeholders": {
+      "protocol": {
+        "type": "String"
+      }
+    }
+  },
+  "@nodeDetailsRadio": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@nodeDetailsLastSeen": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "@mapDeviceNodeCount": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "nodeDetailsUnknownId": "No node ID in this message.",
+  "notificationsTitle": "New message notifications",
+  "notificationsSubtitle": "Show notifications with the sender and message text.",
+  "notificationsPermissionDenied": "Notifications are disabled. Allow them for MeshEver in your device settings.",
+  "notificationsBusy": "Checking permission…",
+  "notificationsBackgroundHint": "Notifications appear only when the app receives a new message from the connected radio.",
+  "runtimePositionUnsupported": "Meshtastic does not support this position option.",
+  "runtimePositionGpsUnavailable": "This radio reports no available GPS.",
+  "runtimePositionIntervalRange": "Position intervals and minimum distance must be between 0 and 4294967295.",
+  "runtimePositionAltitudeRange": "The altitude is outside the valid range.",
+  "runtimePositionCoordinatesRequired": "A fixed position requires valid latitude and longitude.",
+  "runtimePositionLocalReadbackMissing": "The local position could not be read back from the radio.",
+  "runtimePositionCheckDisconnected": "The position check ended because the connection was lost.",
+  "runtimeMeshCorePositionInvalid": "Invalid MeshCore position coordinates.",
+  "runtimeMeshCorePositionUnsupported": "MeshCore Companion cannot verify this position setting.",
+  "runtimeMeshCorePositionCoordinatesRequired": "A fixed MeshCore position requires latitude and longitude.",
+  "runtimeMeshCoreGpsUnavailable": "MeshCore did not report a controllable GPS receiver.",
+  "runtimeMeshCoreFixedPositionGpsOff": "Device GPS must be off to use a fixed MeshCore position.",
+  "runtimePositionSettingsUnverified": "Position settings could not be fully confirmed; changes may already be active. Please reload. {error}",
+  "@runtimePositionSettingsUnverified": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "positionTitle": "GPS & position",
+  "positionDraftHelp": "Changes take effect after you save them to the radio.",
+  "positionGpsEnabled": "Enable radio GPS",
+  "positionGpsUnavailable": "The radio does not report a configurable GPS.",
+  "positionFixed": "Use a fixed position",
+  "positionFixedHelp": "A fixed position replaces live radio GPS coordinates.",
+  "positionLatitude": "Latitude",
+  "positionLongitude": "Longitude",
+  "positionAltitude": "Altitude in metres (optional)",
+  "positionAltitudeHelp": "Leave blank to retain the saved altitude.",
+  "positionSmart": "Enable Smart Position",
+  "positionSmartHelp": "The radio considers movement and minimum distance when sending position reports.",
+  "positionMinimumDistance": "Minimum distance in metres",
+  "positionMinimumInterval": "Minimum interval in seconds",
+  "positionBroadcastInterval": "Position broadcast interval in seconds",
+  "positionGpsInterval": "GPS update interval in seconds",
+  "positionDefaultHelp": "0 uses the radio default.",
+  "positionShare": "Share position in MeshCore adverts",
+  "positionShareHelp": "Controls location in future adverts. Saving does not send an advert.",
+  "positionSave": "Save position",
+  "positionSaveBroadcastHelp": "Saving a fixed Meshtastic position may immediately send a position report.",
+  "positionPhoneTitle": "Use phone position",
+  "positionPhoneHelp": "Request once and use as a fixed-position draft. No continuous tracking; only Save transfers the draft to the radio.",
+  "positionPhoneAccuracy": "Accuracy",
+  "positionApproximate": "Approximate",
+  "positionPrecise": "Precise",
+  "positionPhoneLoading": "Requesting phone position…",
+  "positionPhoneApproximateDraft": "Approximate position added to the draft. Save to transfer it to the radio.",
+  "positionPhonePreciseDraft": "Precise position added to the draft. Save to transfer it to the radio.",
+  "positionPhonePermissionDenied": "Location access is not allowed. Enable it for MeshEver in your device settings.",
+  "positionPhoneDisabled": "Phone Location Services are disabled.",
+  "positionPhonePrecisionDenied": "Precise location is not allowed. Choose Approximate or enable Precise Location in your device settings.",
+  "positionPhoneUnavailable": "The phone position is currently unavailable. Please try again.",
+  "positionPhoneTimeout": "The location request timed out. Please try again.",
+  "positionPhoneUnsupported": "Using the phone position is unavailable on this device.",
+  "runtimeReceived": "Received",
+  "runtimeReceivedMqtt": "Received via MQTT",
+  "runtimeSettingsConnectionChanged": "Connection changed. Reload settings.",
+  "runtimeSettingsDeviceChanged": "Device changed. Reload settings.",
+  "runtimeConnectForSettings": "Connect a radio to access settings.",
+  "runtimeRadioBusy": "The radio is busy. Please wait a moment.",
+  "runtimeBridgeSavedUnavailable": "Bridge stopped: the saved devices or channels are unavailable.",
+  "runtimeDeviceAlreadyAssigned": "This radio is already assigned to the other slot.",
+  "runtimeRadioNotReady": "The radio is not ready yet.",
+  "runtimeHandoffPending": "Handing off to the radio…",
+  "runtimeHandoffUnconfirmed": "Handoff unconfirmed",
+  "runtimeMeshCoreConnectionEnded": "The MeshCore connection has ended.",
+  "runtimeBridgeForwardCancelled": "Bridge forwarding cancelled.",
+  "runtimeMeshCoreResponseTimeout": "MeshCore is not responding; please reconnect.",
+  "runtimeMeshCoreInvalidLora": "Invalid MeshCore LoRa settings.",
+  "runtimeMeshCoreChannelKeyLength": "MeshCore channel keys must be 16 bytes long.",
+  "runtimeMeshCoreFullPublicKey": "MeshCore requires a complete public key.",
+  "runtimeMeshCoreInvalidContact": "Invalid MeshCore contact response.",
+  "runtimeMeshCoreEmptyResponse": "Empty MeshCore response.",
+  "runtimeMeshCoreUnexpectedResponse": "Incomplete or unexpected MeshCore response.",
+  "runtimeMessageEmptyOrNull": "The message must not be empty or contain null characters.",
+  "runtimeMeshCoreNameLength": "MeshCore names must contain at most 31 UTF-8 bytes and no null characters.",
+  "runtimeTimestampOutOfRange": "The timestamp is outside the protocol’s supported range.",
+  "runtimeMeshCoreConnectionClosed": "The MeshCore connection was closed.",
+  "runtimeMeshCoreConnectCancelled": "MeshCore connection attempt cancelled.",
+  "runtimeMeshCoreBluetoothLost": "Bluetooth connection to the MeshCore device was lost.",
+  "runtimeBluetoothServicesChanged": "Bluetooth services changed. Please reconnect.",
+  "runtimeMeshCoreServiceMissing": "This device does not provide a MeshCore companion service.",
+  "runtimeMeshCoreCharacteristicsMissing": "MeshCore Bluetooth characteristics are missing.",
+  "runtimeMeshCoreContactsStartIncomplete": "Incomplete start of the MeshCore contact list.",
+  "runtimeMeshCoreContactsEndIncomplete": "Incomplete end of the MeshCore contact list.",
+  "runtimeMeshCoreUnexpectedChannel": "MeshCore returned an unexpected channel.",
+  "runtimeMeshCoreNotReady": "MeshCore is not ready yet.",
+  "runtimeMeshCoreSettingsAlreadyBusy": "MeshCore settings are already being updated.",
+  "runtimeSettingsReloadAfterConnectionChange": "The connection has changed. Please reload settings.",
+  "runtimeMeshCoreShortNameUnsupported": "MeshCore does not support a separate short name.",
+  "runtimeMeshCoreInvalidChannel": "Invalid MeshCore channel.",
+  "runtimeMeshCoreChannelRolesUnsupported": "MeshCore does not distinguish between primary and secondary channels.",
+  "runtimeMeshCoreLoraFields": "MeshCore uses frequency, bandwidth, SF and coding rate.",
+  "runtimeMeshCoreRepeatUnknown": "MeshCore did not report its current repeat mode; the LoRa change was cancelled.",
+  "runtimeMeshCoreAdminKeysUnsupported": "MeshCore Companion does not provide an admin public-key list.",
+  "runtimeMeshCoreReadbackMismatch": "MeshCore did not fully confirm the change. Please check the settings read back from the device.",
+  "runtimeMeshCoreSettingsVerified": "Saved by the radio and read back.",
+  "runtimeMeshCoreSettingsBusy": "MeshCore settings are being updated. Please wait a moment.",
+  "runtimeMeshCoreUnknownRecipient": "The MeshCore recipient is not a known contact.",
+  "runtimeMeshCoreAmbiguousRecipient": "The MeshCore recipient cannot be uniquely identified by its key prefix.",
+  "runtimeMeshCoreChannelNotConfigured": "This MeshCore channel is not configured.",
+  "runtimeMeshCoreSendReceiptIncomplete": "Incomplete MeshCore send acknowledgement.",
+  "runtimeMeshCoreHandoffAccepted": "Accepted by the radio; delivery unconfirmed.",
+  "runtimeMeshCoreStillConnected": "The MeshCore device is still connected over Bluetooth.",
+  "runtimeDeviceConnectionEnded": "The device connection has ended.",
+  "runtimeSettingsRequestUnconfirmed": "The device did not confirm the settings request.",
+  "runtimeSettingsSendTimeout": "The settings command could not be transmitted in time.",
+  "runtimeSettingsRequestEnded": "The settings request has ended.",
+  "runtimeSettingsRequestRejected": "The device rejected the settings request.",
+  "runtimeSettingsConnectionLost": "Connection lost while updating device settings.",
+  "runtimeMeshtasticConnectForSettings": "Connect Meshtastic to access settings.",
+  "runtimeSettingsRequestBusy": "A settings request is already in progress.",
+  "runtimeSettingsOldConnection": "These settings belong to an earlier connection. Please reload.",
+  "runtimeMeshtasticReadbackMismatch": "The device returned different settings. Please reload.",
+  "runtimeMeshtasticSettingsVerified": "Read back from the device and confirmed.",
+  "runtimeSettingsPendingReconnect": "Connection lost after the save request. The device may be restarting. Reload after reconnecting to verify the change.",
+  "runtimeRadioDisposed": "The radio has been released.",
+  "runtimeConnectCancelled": "Connection attempt cancelled.",
+  "runtimeBluetoothDisconnected": "Bluetooth connection lost.",
+  "runtimeOwnNodeIdMissing": "The device did not provide its own node ID.",
+  "runtimeMeshtasticNotReady": "Meshtastic is not ready yet.",
+  "runtimeChannelInactive": "This channel is not active on the device.",
+  "runtimeTransmitDisabled": "Transmission is disabled in the radio configuration.",
+  "runtimeRadioNotSendReady": "The radio is not ready to transmit.",
+  "runtimeBluetoothHandoff": "Handed off to the device over Bluetooth",
+  "runtimeConfigurationTimeout": "Timed out while loading device data.",
+  "runtimeBluetoothCleanupIncomplete": "The Bluetooth connection could not be fully closed.",
+  "runtimeConnectionEndedMeanwhile": "The connection ended in the meantime.",
+  "runtimeSettingsCommandCancelled": "Settings command cancelled.",
+  "runtimeMeshtasticInvalidNodeId": "Invalid Meshtastic node ID.",
+  "runtimePrimaryChannel": "Primary channel",
+  "runtimeMeshtasticChannelSlots": "Meshtastic has channel slots 0 through 7.",
+  "runtimeMeshtasticChannelKeyLength": "The channel key must contain 0, 1, 16 or 32 bytes.",
+  "runtimeSelectAnotherPrimary": "First select another channel as the primary channel.",
+  "runtimeInvalidRegionPreset": "Invalid region or modem preset.",
+  "runtimeInvalidModulation": "Invalid bandwidth, spreading factor or coding rate.",
+  "runtimeInvalidFrequencyPowerHop": "Invalid frequency slot, transmit power or hop limit.",
+  "runtimeAdminIdentityIncomplete": "The device has not provided its complete existing identity. Admin keys cannot be safely changed.",
+  "runtimeAdminKeyLimits": "Up to three admin keys of 32 bytes each are allowed.",
+  "runtimeAdminKeysDuplicate": "Admin keys must not contain duplicates.",
+  "runtimeManagedDeviceNeedsAdminKey": "A managed device needs at least one admin key.",
+  "runtimeMeshtasticServicesChanged": "The Bluetooth services changed. Please reconnect.",
+  "runtimeMeshtasticServiceMissing": "Meshtastic BLE service is missing.",
+  "runtimeMeshtasticServiceReadWriteMissing": "The Meshtastic BLE service does not support reading or writing.",
+  "runtimeBleNotReady": "BLE is not ready yet.",
+  "runtimeBlePacketTooLarge": "The BLE packet is too large.",
+  "runtimeBluetoothMtuTooSmall": "The Bluetooth MTU is too small for this message.",
+  "runtimeBluetoothConnectionEnded": "The Bluetooth connection has ended.",
+  "runtimeBluetoothConnectCancelled": "Bluetooth connection attempt cancelled.",
+  "runtimeBluetoothConnectionMonitorEnded": "Bluetooth connection monitoring ended.",
+  "runtimeBluetoothUnavailableOrDenied": "Bluetooth is unavailable or permission was denied.",
+  "runtimeBluetoothAdapterMonitorEnded": "Bluetooth adapter monitoring ended.",
+  "runtimeSettingsUnsupported": "Device settings are not supported.",
+  "runtimeBluetoothLeUnsupported": "Bluetooth LE is not available on this device.",
+  "runtimeBluetoothPermissionMissing": "Bluetooth permission is missing. Allow MeshEver in your device settings.",
+  "runtimeBluetoothEnable": "Please enable Bluetooth in your device settings.",
+  "runtimeBluetoothUnavailable": "Bluetooth is currently unavailable.",
+  "runtimeBluetoothPermissionTimeout": "Bluetooth authorisation was not completed.",
+  "runtimeIosBackgroundExpired": "Background time expired; pending forwarding was discarded.",
+  "runtimeDeviceSelectionChanged": "Device selection changed.",
+  "runtimeStopBridgeBeforeChannelChange": "Stop the bridge before changing channels.",
+  "runtimeChannelSelectionChanged": "Channel selection changed.",
+  "runtimeBridgeRequiresDevicesChannels": "Two connected devices and valid channels are required.",
+  "runtimeBridgeStopped": "Bridge stopped.",
+  "runtimeBluetoothWakeExpired": "Bluetooth wake time expired; pending forwarding was discarded.",
+  "runtimeBridgeDeviceChanged": "Connected device changed; bridge stopped.",
+  "runtimeBridgeConnectionChanged": "Connection changed; pending forwarding was discarded.",
+  "runtimeBridgeReceptionInterrupted": "Message reception interrupted; pending forwarding was discarded.",
+  "runtimeBridgeAlreadyForwarded": "Already forwarded through a MeshEver bridge.",
+  "runtimeDuplicateMessage": "Duplicate message.",
+  "runtimeBridgeTextTooLong": "Text with the bridge marker is too long for the destination radio.",
+  "runtimeBridgeQueueFull": "The destination radio’s queue is full.",
+  "runtimeIosBackgroundDenied": "The operating system did not grant additional background time.",
+  "runtimeIosNativeMissing": "Background execution is unavailable on this device.",
+  "runtimeBridgeTextTooLongAfterChange": "The text is too long after the destination changed.",
+  "runtimeBridgeForwarding": "Forwarding.",
+  "runtimeBridgeHandedOff": "Handed off to the destination radio.",
+  "runtimeBridgeEnded": "Bridge ended.",
+  "runtimeHandoffBeforeRestartUnconfirmed": "Handoff before app restart was not confirmed",
+  "runtimeSavedChannel": "Saved channel {channel}",
+  "@runtimeSavedChannel": {
+    "placeholders": {
+      "channel": {
+        "type": "int"
+      }
+    }
+  },
+  "runtimeChannel": "Channel {channel}",
+  "@runtimeChannel": {
+    "placeholders": {
+      "channel": {
+        "type": "int"
+      }
+    }
+  },
+  "runtimeReceiveFailed": "Message reception failed: {error}",
+  "@runtimeReceiveFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeChatLoadFailed": "Could not load chat history: {error}",
+  "@runtimeChatLoadFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeChatSaveFailed": "Could not save chat history: {error}",
+  "@runtimeChatSaveFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeBridgeLoadFailed": "Could not load the bridge: {error}",
+  "@runtimeBridgeLoadFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeBridgeSaveFailed": "Could not save the bridge: {error}",
+  "@runtimeBridgeSaveFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeRadiosLoadFailed": "Could not load saved radios: {error}",
+  "@runtimeRadiosLoadFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeRadiosSaveFailed": "Could not save radios: {error}",
+  "@runtimeRadiosSaveFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeProtocolChangeFailed": "Protocol change failed: {error}",
+  "@runtimeProtocolChangeFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeBluetoothScanStopFailed": "Could not stop Bluetooth scanning: {error}",
+  "@runtimeBluetoothScanStopFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeConnectionFailed": "Connection failed: {error}",
+  "@runtimeConnectionFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeDisconnectFailed": "Disconnection failed: {error}",
+  "@runtimeDisconnectFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeSendUnconfirmed": "Send not confirmed: {error}. The message may already have been handed off. It will not be resent automatically.",
+  "@runtimeSendUnconfirmed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeMeshCoreCommandRejected": "MeshCore rejected the command (code {code}).",
+  "@runtimeMeshCoreCommandRejected": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeTxPowerRange": "Transmit power must be between -9 and {maximum} dBm.",
+  "@runtimeTxPowerRange": {
+    "placeholders": {
+      "maximum": {
+        "type": "int"
+      }
+    }
+  },
+  "runtimeMeshCoreTextLimit": "MeshCore allows at most {limit} UTF-8 bytes here.",
+  "@runtimeMeshCoreTextLimit": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "runtimeErrorWithCleanupFailure": "{error}; could not disconnect Bluetooth: {cleanupError}",
+  "@runtimeErrorWithCleanupFailure": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      },
+      "cleanupError": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeMeshCoreSettingsUnverified": "MeshCore settings could not be fully verified; changes may already be active. Please reload. {error}",
+  "@runtimeMeshCoreSettingsUnverified": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeBluetoothCommandLimit": "Bluetooth currently allows {limit} bytes per command; shorten the message or reconnect.",
+  "@runtimeBluetoothCommandLimit": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "runtimeBluetoothDisconnectFailed": "Could not disconnect Bluetooth: {error}",
+  "@runtimeBluetoothDisconnectFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeSettingsRejected": "Device settings rejected: {code}.",
+  "@runtimeSettingsRejected": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeTextLength": "The message must contain 1–{limit} UTF-8 bytes.",
+  "@runtimeTextLength": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "runtimeSendFailed": "Send failed: {error}",
+  "@runtimeSendFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimePacketRejected": "The device rejected packet {packetId} (code {code}).",
+  "@runtimePacketRejected": {
+    "placeholders": {
+      "packetId": {
+        "type": "int"
+      },
+      "code": {
+        "type": "int"
+      }
+    }
+  },
+  "runtimeRadioDeliveryFailed": "Radio delivery failed: {code}.",
+  "@runtimeRadioDeliveryFailed": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeBluetoothCleanupFailed": "Bluetooth could not be disconnected cleanly: {error}",
+  "@runtimeBluetoothCleanupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeNameLength": "{label} must contain {minimum}–{maximum} UTF-8 bytes without control characters.",
+  "@runtimeNameLength": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "minimum": {
+        "type": "int"
+      },
+      "maximum": {
+        "type": "int"
+      }
+    }
+  },
+  "runtimeBleCharacteristicMissing": "BLE characteristic {uuid} is missing.",
+  "@runtimeBleCharacteristicMissing": {
+    "placeholders": {
+      "uuid": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeBluetoothScanFailed": "Bluetooth scan failed: {error}",
+  "@runtimeBluetoothScanFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeBluetoothStatusFailed": "Bluetooth status failed: {error}",
+  "@runtimeBluetoothStatusFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeBluetoothWakeExpiredReason": "Bluetooth wake time expired; pending forwarding was discarded. {error}",
+  "@runtimeBluetoothWakeExpiredReason": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeIosNativeExecutionFailed": "Background execution failed ({code}).",
+  "@runtimeIosNativeExecutionFailed": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeBackgroundTimeFailed": "Additional background time failed: {error}",
+  "@runtimeBackgroundTimeFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeHandoffFailed": "Handoff failed: {error}",
+  "@runtimeHandoffFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimePendingHandoffUnconfirmed": "{detail} The current handoff was not confirmed.",
+  "@runtimePendingHandoffUnconfirmed": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeUnknownCode": "unknown",
+  "runtimeNameLabel": "Name",
+  "runtimeShortNameLabel": "Short name",
+  "runtimeChannelNameLabel": "Channel name",
+  "runtimeLegacyHandoffComplete": "Handed off to the radio",
+  "runtimeLegacyRadioAccepted": "Accepted by the radio",
+  "runtimeMeshCoreInvalidPathHash": "Invalid MeshCore path identifier.",
+  "runtimeMeshCorePathHashUnsupported": "This MeshCore firmware does not support a verifiable path identifier.",
+  "runtimeNotificationsUpdateFailed": "Notifications could not be updated: {error}",
+  "runtimeNotificationShowFailed": "The notification could not be shown: {error}",
+  "@runtimeNotificationsUpdateFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "@runtimeNotificationShowFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsBindingLost": "The assigned device has changed. Open the settings for the device you want to edit again.",
+  "settingsDeviceChanged": "The radio has changed.",
+  "settingsReadPending": "Settings read from the radio again. Check the previously unconfirmed change.",
+  "settingsReadFailed": "Could not load settings: {error}",
+  "@settingsReadFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsVerified": "Change confirmed. {description}",
+  "@settingsVerified": {
+    "placeholders": {
+      "description": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsPending": "Not confirmed yet. {description} Read again after reconnecting; the change will not be resent automatically.",
+  "@settingsPending": {
+    "placeholders": {
+      "description": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsSavedNotice": "Change confirmed. The bridge remains off.",
+  "settingsPendingNotice": "Handoff not confirmed yet. Read again after reconnecting.",
+  "settingsSaveFailed": "Change not confirmed: {error} Read from the radio again before trying again.",
+  "@settingsSaveFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsTitle": "{slot} settings",
+  "@settingsTitle": {
+    "placeholders": {
+      "slot": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsScopeHelp": "Each section is saved separately. Saving switches the bridge off, and it stays off afterwards.",
+  "settingsReadAgain": "Read from radio again",
+  "settingsSaving": "Checking change…",
+  "settingsLoading": "Reading settings…",
+  "settingsWrongDevice": "This settings page is no longer connected to its radio.",
+  "settingsWaiting": "Waiting for the radio. Settings will be read again after reconnecting.",
+  "settingsUnsupported": "This radio does not provide settings.",
+  "settingsDeviceName": "Device name",
+  "settingsName": "Name",
+  "settingsByteLimit": "Up to {max} UTF-8 bytes",
+  "@settingsByteLimit": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsShortName": "Short name",
+  "settingsSaveName": "Save names",
+  "settingsChannels": "Channels",
+  "settingsChannelSlot": "Channel slot",
+  "settingsChannelName": "Channel name",
+  "settingsChannelRole": "Channel role",
+  "settingsRoleDisabled": "Disabled",
+  "settingsRolePrimary": "Primary",
+  "settingsRoleSecondary": "Secondary",
+  "settingsChannelEnabled": "Channel enabled",
+  "settingsChannelKey": "Channel key",
+  "settingsEncryption": "Encryption",
+  "settingsEncryptionPublic": "Default key",
+  "settingsEncryptionNone": "Empty",
+  "settingsEncryptionExisting": "1 byte",
+  "settingsEncryption128": "128 bit",
+  "settingsEncryption256": "256 bit",
+  "settingsKeyHelp": "Copy keys unchanged between radios, or generate a new one.",
+  "settingsKeyNeedsSave": "New key ready. Use “Save channel” to send it to the radio.",
+  "settingsHideKey": "Hide key",
+  "settingsShowKey": "Show key",
+  "settingsGenerateKey": "Generate new key",
+  "settingsSaveChannel": "Save channel",
+  "settingsInvalidKey": "Enter a valid key.",
+  "settingsKeyLength": "The key must match the selected encryption.",
+  "settingsKey128Required": "Enter a valid 128-bit key.",
+  "settingsLoRa": "LoRa radio settings",
+  "settingsRegion": "Region",
+  "settingsUsePreset": "Use modem preset",
+  "settingsPreset": "Modem preset",
+  "settingsFrequency": "Frequency (MHz)",
+  "settingsBandwidth": "Bandwidth (kHz)",
+  "settingsBandwidthValues": "Valid: 20 / 31.25 / 62.5 / 125 / 203.125 / 250 / 406.25 / 500 / 812.5 / 1625",
+  "settingsSpreadingFactor": "Spreading factor",
+  "settingsCodingRate": "Coding rate · denominator of 4/…",
+  "settingsTxPower": "Transmit power (dBm)",
+  "settingsFrequencySlot": "Frequency slot",
+  "settingsHopLimit": "Hop limit",
+  "settingsTxEnabled": "Radio transmission enabled",
+  "settingsSaveLoRa": "Save LoRa",
+  "settingsUnknownOption": "Unknown ({value})",
+  "@settingsUnknownOption": {
+    "placeholders": {
+      "value": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsSelectOption": "Choose an option.",
+  "settingsPublicKeys": "Public keys",
+  "settingsOwnPublicKey": "Own public key",
+  "settingsNotReported": "Not reported.",
+  "settingsAdminKeys": "Admin public keys",
+  "settingsAdminHelp": "Up to three 256-bit admin public keys. An empty field removes that entry.",
+  "settingsHideAdmins": "Hide admin keys",
+  "settingsShowAdmins": "Show admin keys",
+  "settingsAdminKey": "Admin {number}",
+  "@settingsAdminKey": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsAdminKeyInvalid": "Enter a valid 256-bit admin public key.",
+  "settingsSaveAdmins": "Save admin keys",
+  "settingsDuplicateAdmins": "Admin keys must be unique.",
+  "settingsNameRequired": "Enter a name.",
+  "settingsControlCharacters": "Control characters are not allowed.",
+  "settingsNameTooLong": "No more than {max} UTF-8 bytes allowed.",
+  "@settingsNameTooLong": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsIntegerRange": "Enter a whole number between {min} and {max}.",
+  "@settingsIntegerRange": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsNumberRange": "Enter a value between {min} and {max}.",
+  "@settingsNumberRange": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "mapTilesError": "Map tiles could not be loaded. Check your internet connection.",
+  "mapUnavailable": "The map is currently unavailable.",
+  "mapNoPositions": "No positions yet",
+  "mapNoPositionsDescription": "Nodes appear here once your radio knows their GPS or fixed position.",
+  "mapIphoneOnly": "Maps are unavailable on this device.",
+  "mapStandard": "Map",
+  "mapSatellite": "Satellite",
+  "mapFitAll": "Show all nodes",
+  "mapNodeCount": "{slot} · {count, plural, one {1 node} other {{count} nodes}}",
+  "@mapNodeCount": {
+    "placeholders": {
+      "slot": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsPublicKeyHelp": "Default and 1-byte keys are publicly known.",
+  "settingsMeshCoreEncryption": "AES · 128 bit",
+  "settingsCommunityPreset": "Community radio preset",
+  "settingsCustomPreset": "Custom",
+  "settingsPresetSearch": "Search radio presets",
+  "settingsNoPresetMatches": "No matching radio presets.",
+  "settingsCommunityPresetHelp": "A radio preset fills in frequency, bandwidth, spreading factor and coding rate. Use “Save LoRa” to send these values to the radio.",
+  "settingsPresetParameters": "{frequency} MHz · {bandwidth} kHz · SF {sf} · CR 4/{cr}",
+  "settingsClosePresetPicker": "Close",
+  "@settingsPresetParameters": {
+    "placeholders": {
+      "frequency": {
+        "type": "String"
+      },
+      "bandwidth": {
+        "type": "String"
+      },
+      "sf": {
+        "type": "String"
+      },
+      "cr": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsPresetUnsupported": "This radio preset requires newer firmware with configurable path hash length.",
+  "chatUnreadCount": "{count, plural, =0{No unread messages} =1{1 unread message} other{{count} unread messages}}",
+  "chatNewMessage": "New",
+  "@chatUnreadCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "runtimeUnexpectedError": "Something went wrong. Please try again.",
+  "runtimeDeviceUnreachable": "The radio is out of reach. Check that it is switched on and nearby.",
+  "runtimeBluetoothPairingFailed": "Bluetooth pairing could not be completed. Reconnect and check the PIN on the radio.",
+  "runtimeBluetoothFailed": "The Bluetooth connection could not be established or maintained. Please reconnect.",
+  "runtimeRequestTimedOut": "The response took too long. Please try again.",
+  "runtimeRecipientUnreachable": "Delivery was not confirmed. The recipient may be out of reach.",
+  "runtimeMessageEncryptionFailed": "The message could not be encrypted. Check the recipient’s keys.",
+  "runtimeRadioSendWait": "The radio needs to wait before sending again. Please try later.",
+  "runtimeMessageRejected": "The radio could not deliver the message.",
+  "runtimeCommandRejected": "The radio rejected the request. Please check the settings.",
+  "runtimeBluetoothServiceIncomplete": "The radio does not provide all required Bluetooth features. Check its firmware and the selected protocol.",
+  "runtimeBackgroundUnavailable": "Background forwarding is currently unavailable. Open MeshEver and try again.",
+  "chatReplyAction": "Reply",
+  "chatRetryAction": "Send again",
+  "chatCancelReply": "Cancel reply",
+  "chatReplyingTo": "Reply to {name}",
+  "chatOriginalUnavailable": "Original message unavailable",
+  "@chatReplyingTo": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeSendUnconfirmedNoDetails": "Send not confirmed. The message may already have been handed off. It will not be resent automatically.",
+  "runtimeReplyInvalid": "The reply could not be linked to a message. Please select the message again.",
+  "mapPhoneLocation": "My location",
+  "mapPhoneLocationApproximate": "My location (approximate)",
+  "mapLocatePhone": "Show my phone location",
+  "chatSending": "Sending…",
+  "chatSendFailed": "Sending failed",
+  "chatChannelSent": "Sent · Channel messages have no delivery receipt",
+  "chatHeardRepeats": "Heard back on the mesh ({count}×)",
+  "runtimeMeshCoreChannelAccepted": "Accepted by the radio; channel messages have no recipient acknowledgement.",
+  "runtimeMeshCoreDirectAccepted": "Accepted by the radio; waiting for recipient acknowledgement.",
+  "homeCancelConnection": "Cancel connection attempt",
+  "@chatHeardRepeats": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsMoreDevice": "More device settings",
+  "settingsModuleGroups": "Module settings",
+  "settingsGroupHelp": "Values are read directly from the device. Available fields depend on firmware and hardware. Changes may restart the device or disconnect Bluetooth.",
+  "settingsSaveGroup": "Save changes",
+  "settingsNoChanges": "No changes",
+  "settingsAddEntry": "Add entry",
+  "settingsRemoveEntry": "Remove entry",
+  "settingsListHelp": "One value per line",
+  "settingsFieldReadOnly": "Read only",
+  "settingsInvalidValue": "Invalid value",
+  "settingsGroupUser": "User and device identity",
+  "settingsGroupDevice": "Device and role",
+  "settingsGroupPosition": "Position and GPS",
+  "settingsGroupPower": "Power and power saving",
+  "settingsGroupNetwork": "Network and Wi-Fi",
+  "settingsGroupDisplay": "Display",
+  "settingsGroupLoRa": "LoRa and radio",
+  "settingsGroupBluetooth": "Bluetooth",
+  "settingsGroupSecurity": "Security",
+  "settingsGroupDeviceUi": "Device interface",
+  "settingsGroupMqtt": "MQTT",
+  "settingsGroupSerial": "Serial interface",
+  "settingsGroupNotification": "External notification",
+  "settingsGroupStoreForward": "Store & Forward",
+  "settingsGroupRangeTest": "Range test",
+  "settingsGroupTelemetry": "Telemetry and sensors",
+  "settingsGroupCannedMessages": "Canned messages",
+  "settingsGroupAudio": "Audio",
+  "settingsGroupRemoteHardware": "Hardware pins",
+  "settingsGroupNeighborInfo": "Neighbor information",
+  "settingsGroupAmbientLighting": "Lighting",
+  "settingsGroupDetectionSensor": "Detection sensor",
+  "settingsGroupPaxcounter": "Paxcounter",
+  "settingsGroupStatusMessage": "Status message",
+  "settingsGroupTrafficManagement": "Traffic management",
+  "settingsGroupTak": "TAK",
+  "settingsGroupMeshBeacon": "Mesh beacon",
+  "settingsGroupRingtone": "Ringtone",
+  "settingsGroupOtherParams": "Contacts, privacy and acknowledgements",
+  "settingsGroupTuning": "Radio timing",
+  "settingsGroupAutoAdd": "Automatic contacts",
+  "settingsGroupCustom": "Device and sensor options",
+  "settingsGroupRepeater": "Repeater mode",
+  "settingsGroupScope": "Flood scope",
+  "settingsGroupPin": "Change Bluetooth PIN",
+  "settingsPinUnverified": "Firmware acknowledges the PIN command. The new PIN can only be checked when pairing again.",
+  "chatAckTimeout": "No recipient acknowledgement",
+  "chatWaitingAck": "Waiting for recipient acknowledgement",
+  "settingsDiscardTitle": "Discard changes?",
+  "settingsDiscardBody": "These changes have not been sent to the radio yet.",
+  "settingsDiscard": "Discard",
+  "settingsKeepEditing": "Keep editing",
+  "settingsFirmwareUnsupported": "The connected firmware does not expose these settings.",
+  "nodeDetailsResetPath": "Reset radio path",
+  "nodeDetailsResetPathDescription": "The next direct message will discover its radio path again. The contact is kept.",
+  "nodeDetailsResetPathSuccess": "Radio path reset and verified on the device.",
+  "nodeDetailsResetPathFailed": "Reset not confirmed. Reload before trying again. {error}",
+  "@nodeDetailsResetPathFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeMeshcoreContactsFull": "The MeshCore device contact storage is full. New contacts were not added.",
+  "runtimeMeshcoreContactPathUnverified": "The contact path was not confirmed. Reload the contact.",
+  "runtimeContactPathUnsupported": "This device does not support resetting contact paths.",
+  "settingsHelp": "Help",
+  "settingsRefresh": "Refresh",
+  "settingsClose": "Close",
+  "settingsGroupMessageTexts": "Message texts",
+  "settingsAdditionalOptions": "More options",
+  "settingsDeviceGroups": "Device settings"
+}

@@ -1,0 +1,19 @@
+{
+  "repository": "https://github.com/meshtastic/protobufs",
+  "commit": "51028ca5a6945c76d3977c2bb803f9947d319ac5",
+  "sha256": {
+    "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "meshtastic/admin.proto": "8d7bf8a86ef262ae46326853b827fe7af04c797e85df2a1f651afc283a6334f9",
+    "meshtastic/atak.proto": "afcdd96c5e5082053cc6839e37c6cc9b2f4ef267546bc24f21c0e315e2ba6aa5",
+    "meshtastic/channel.proto": "3e0cc5f95a5852db30585302321e671318c453519945625dcebc1cac21b6187e",
+    "meshtastic/config.proto": "f5aee2fd80f724bf82e39a93ffa2b0c5cd393bae580b2f695246bbe3157dcd11",
+    "meshtastic/connection_status.proto": "623bde706f2db5722aa2c8dc08c9241b4e7d7f4d20bca61b819917a4ed91ea5c",
+    "meshtastic/device_ui.proto": "d434360fecdd12ae3ea6a1199b5ae330153456f5cb5771e1d93d2b7ef391e138",
+    "meshtastic/field_metadata.proto": "618171c0c80c5047ea5e867b19c32fb04e58da339e5d47e382e48894e081dc4e",
+    "meshtastic/mesh.proto": "bfbca5d06595c9d81f3236aa7653ef9ad968353a74a2cc1a8ff86f59765503e7",
+    "meshtastic/module_config.proto": "4a0680b88b8966f447dcecd6825c282379ca470c7edc3fcefde7f2a82c67f2e9",
+    "meshtastic/portnums.proto": "0e765c6ae283ba866047c0579d3820e28b60b56187cc9f55c4d78bd15440440a",
+    "meshtastic/telemetry.proto": "981123786f03879daebaabe372d748919539ff1c7bd2fc7f92d27b6b94f06663",
+    "meshtastic/xmodem.proto": "202012d9ae7642b1599cf269d03d41c6d18f28602f6e65976f0c6e954e3b9ea0"
+  }
+}

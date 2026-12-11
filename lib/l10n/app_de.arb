@@ -1,0 +1,1055 @@
+{
+  "@@locale": "de",
+  "bleDiagnosticsTitle": "BLE-Diagnose",
+  "bleDiagnosticsDescription": "Hier siehst du die Verbindungsschritte und technische Fehler. Kopiere die Diagnose und sende sie an den Support.",
+  "bleDiagnosticsPrivacy": "PIN, Schlüssel und Nachrichteninhalte werden nicht aufgezeichnet.",
+  "bleDiagnosticsEmpty": "Noch kein Verbindungsversuch. Starte eine Verbindung mit diesem MeshCore-Gerät, um die Diagnose aufzuzeichnen.",
+  "bleDiagnosticsCopy": "Diagnose kopieren",
+  "bleDiagnosticsCopied": "BLE-Diagnose kopiert.",
+  "appSettings": "Einstellungen",
+  "appLanguage": "Sprache",
+  "appSystemLanguage": "Systemsprache",
+  "appLanguageSaveFailed": "Sprache konnte nicht gespeichert werden.",
+  "appSourceCode": "Quellcode auf GitHub",
+  "appPrivacyPolicy": "Datenschutz",
+  "appTerms": "Nutzungsbedingungen",
+  "appLinkFailed": "Der Link konnte nicht geöffnet werden.",
+  "appGpsNavigation": "GPS & Position findest du unter Geräte → Zahnrad am verbundenen Gerät.",
+  "chatConversations": "Gespräche",
+  "chatSearch": "Suchen",
+  "chatSearchMessages": "Nachricht oder Absender suchen",
+  "chatSearchConversations": "Kanal, Name oder Nachricht suchen",
+  "chatNoSearchResults": "Keine Treffer",
+  "chatMessagesCount": "{count, plural, =0{Keine Nachrichten} =1{1 Nachricht} other{{count} Nachrichten}}",
+  "chatNewConversation": "Noch keine Nachrichten",
+  "chatConfirmed": "Bestätigt",
+  "chatUnconfirmed": "Nicht bestätigt",
+  "chatSenderCount": "{name}: {count}",
+  "chatClearSearch": "Suche schließen",
+  "chatConversationRadio": "Gespräche · {slot}",
+  "chatSavedDirect": "Direktchats",
+  "@chatMessagesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@chatSenderCount": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@chatConversationRadio": {
+    "placeholders": {
+      "slot": {
+        "type": "String"
+      }
+    }
+  },
+  "chatSenderCounts": "Nachrichten nach Absender",
+  "bridgeAlreadyForwarded": "Bereits über eine Bridge weitergeleitet.",
+  "bridgeOtherRelayHeard": "Andere Bridge bereits gehört; doppelte Weiterleitung verworfen.",
+  "bridgePrivateChannelsHint": "Die Bridge verbindet ausschließlich private Kanäle mit eigenem Schlüssel. Öffentliche und ungeprüfte Kanäle stehen nicht zur Auswahl.",
+  "bridgeNoPrivateChannel": "Kein privater Kanal verfügbar",
+  "bridgePrivateChannelsRequired": "Die Bridge erfordert auf beiden Geräten einen privaten Kanal mit eigenem Schlüssel.",
+  "bridgePrivacyChanged": "Kanal ist öffentlich oder ungeprüft; Bridge angehalten.",
+  "bridgeSavedRequiresPrivate": "Bridge angehalten: Beide Kanäle müssen privat verschlüsselt sein.",
+  "corePrimaryChannel": "Primary Channel",
+  "coreChannel": "Kanal {index}",
+  "@coreChannel": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "coreSavedChannel": "Gespeicherter Kanal {index}",
+  "@coreSavedChannel": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "homeConnectedRadios": "Verbundene Funkgeräte",
+  "homeAbout": "Über MeshEver",
+  "homeAboutDescription": "Meshtastic und MeshCore über Bluetooth.",
+  "homeDevices": "Geräte",
+  "homeNodes": "Knoten",
+  "homeChat": "Chat",
+  "homeBridge": "Bridge",
+  "homeMap": "Karte",
+  "homeConnectionsEyebrow": "DEINE VERBINDUNGEN",
+  "homeConnectionsTitle": "Deine Funkgeräte.\nEin gemeinsamer Chat.",
+  "homeConnectionsIntro": "Verbinde bis zu drei Meshtastic- oder MeshCore-Funkgeräte gleichzeitig. Alle Funktionen sind kostenlos.",
+  "homeBluetoothHint": "Bluetooth am Smartphone und am Funkgerät aktivieren. Jedes Gerät belegt einen eigenen Platz.",
+  "homeReadyToConnect": "Bereit zum Verbinden",
+  "homeChannels": "Kanäle",
+  "homeOpenChat": "Chat öffnen",
+  "homeDeviceSettings": "Geräteeinstellungen",
+  "homeDisconnect": "Verbindung trennen",
+  "homeConnectingButton": "Verbinde …",
+  "homeConnectDevice": "Gerät verbinden",
+  "homeReconnect": "Erneut verbinden",
+  "homeStopReconnect": "Wiederverbinden stoppen",
+  "homeChooseOtherDevice": "Anderes Gerät auswählen",
+  "homeBridgeRestoring": "Bridge wird wiederhergestellt",
+  "homeBridgeOff": "Bridge ausgeschaltet",
+  "homeBridgeActive": "Bridge aktiv · A ↔ B",
+  "homeBridgeWaiting": "Warte auf beide Funkgeräte",
+  "homeBridgeEyebrow": "DEINE BRIDGE",
+  "homeBridgeTitle": "Zwei Netze.\nIn beide Richtungen.",
+  "homeBridgeIntro": "Neue Nachrichten werden zwischen den ausgewählten privaten Kanälen der beiden Funkgeräte weitergeleitet.",
+  "homeBridgeConnectHint": "Verbinde beide Funkgeräte, um die Bridge zu starten.",
+  "homeGoToDevices": "Zu den Geräten",
+  "homeBridgeEditHint": "Zum Ändern der Kanäle die Bridge ausschalten.",
+  "homeBridgeBackgroundHint": "Die Bridge bleibt auch im Hintergrund und bei gesperrtem Bildschirm aktiv. Nach manuellem Beenden im App-Umschalter öffne MeshEver erneut. Die Herkunft wird ergänzt; zu lange Texte, Direktnachrichten und MQTT-Nachrichten werden nicht weitergeleitet.",
+  "homeBridgeTimeHint": "Das Betriebssystem kann die Hintergrundausführung begrenzen. Ausgelassene und nicht bestätigte Übergaben erscheinen im Verlauf; es gibt keinen automatischen Neuversand.",
+  "homeDropped": "Ausgelassen",
+  "homeBridgeHistoryEyebrow": "LETZTE WEITERLEITUNGEN",
+  "homeBridgeHistoryEmpty": "Hier erscheinen die nächsten Weiterleitungen und ausgelassenen Nachrichten.",
+  "homeHandoffComplete": "An Funkgerät übergeben",
+  "homeHandoffFailed": "Übergabe fehlgeschlagen",
+  "homeNotConnected": "Nicht verbunden",
+  "homeChannel": "Kanal",
+  "homeNoChannelAvailable": "Kein Kanal verfügbar",
+  "homeSearchNodes": "Name oder Knoten-ID suchen",
+  "homeNoMatch": "Kein Treffer",
+  "homeNoNodes": "Noch keine Knoten",
+  "homeNodeSearchHint": "Versuche einen anderen Namen oder eine Knoten-ID.",
+  "homeKnownNodesHint": "Hier erscheinen die bekannten Knoten deines Funkgeräts.",
+  "homeNoChannelYet": "Noch kein Kanal",
+  "homeDirectMessage": "Direktnachricht",
+  "homeBackToChannels": "Zurück zu den Kanälen",
+  "homeOfflineHistory": "Gespeicherter Verlauf · Zum Senden Gerät verbinden",
+  "homeSavedDirectChats": "Gespeicherte Direktunterhaltungen",
+  "homeFirstMessageTitle": "Platz für deine erste Nachricht",
+  "homeSelectSavedChatHint": "Wähle eine Unterhaltung, um ihre gespeicherten Nachrichten zu lesen.",
+  "homeChannelMessagesHint": "Neue Nachrichten im gewählten Kanal erscheinen hier.",
+  "homeChooseDirectChat": "Direktunterhaltung auswählen",
+  "homeMessagePlaceholder": "Nachricht schreiben …",
+  "homeDeviceNotConnected": "Gerät nicht verbunden",
+  "homeSendMessage": "Nachricht senden",
+  "homeChooseRadio": "Funkgerät auswählen",
+  "homePairingHint": "Lass dein Funkgerät eingeschaltet und in der Nähe. Eine PIN-Abfrage erfolgt bei Bedarf über das Betriebssystem.",
+  "homeScanning": "Suche läuft …",
+  "homeNearbyDevices": "Geräte in der Nähe",
+  "homeScanAgain": "Erneut suchen",
+  "homeNoRadioFound": "Noch kein Funkgerät gefunden",
+  "homeScanEmptyHint": "Prüfe, ob Bluetooth am Funkgerät aktiv ist und es nicht bereits mit einer anderen App verbunden ist.",
+  "homeAlreadyAssigned": "Bereits einem Gerät zugeordnet",
+  "homeUnknownProtocol": "Protokoll unbekannt",
+  "homeNodeIdEyebrow": "KNOTEN-ID",
+  "homeYourConnectedRadio": "Dein verbundenes Funkgerät",
+  "homePositionEyebrow": "POSITION",
+  "homeClose": "Schließen",
+  "homeMessageAction": "Nachricht",
+  "homeDismissNotice": "Hinweis schließen",
+  "homeRestoringConnection": "Verbindung wird wiederhergestellt …",
+  "homeWaitingRadio": "Warte auf Funkgerät …",
+  "homeConnectedBluetooth": "Über Bluetooth verbunden",
+  "homeChooseNearbyRadio": "Wähle ein Funkgerät in deiner Nähe.",
+  "homeSavedRadioConnecting": "Gespeichertes Funkgerät wird erneut verbunden.",
+  "homeAutoReconnectHint": "Wird automatisch erneut verbunden, sobald es erreichbar ist.",
+  "homeSavedRadioHint": "Gespeichertes Funkgerät. Du kannst es direkt wieder verbinden.",
+  "homeConnectionStarting": "Verbindung wird aufgebaut …",
+  "homeDeviceSyncing": "Gerät wird synchronisiert …",
+  "homeConnected": "Verbunden",
+  "homeConnectionError": "Verbindungsfehler",
+  "homeLastSeenUnknown": "Zuletzt gesehen: unbekannt",
+  "homeLastSeenNow": "Gerade eben gesehen",
+  "homeDeviceSlot": "{slot}",
+  "homeDeviceProtocol": "{slot} · {protocol}",
+  "homeScannerEyebrow": "{slot} · {protocol}",
+  "homeConnectForNodes": "Verbinde {slot}, um seine Knoten zu sehen.",
+  "homeYourRadioId": "Dein Funkgerät · {id}",
+  "homeMessageTo": "Nachricht an {name}",
+  "homeConversationHint": "Dein Gespräch mit {name} beginnt hier.",
+  "homeConnectForMessages": "Verbinde {slot}, um Nachrichten zu empfangen und zu senden.",
+  "homeViaRadio": "Über {slot} · {protocol}",
+  "homeByteCount": "{count}/{limit} Bytes",
+  "homeSavedChatId": "{id} · Gespeicherter Chat",
+  "homeLastSeenMinutes": "{count, plural, one {Vor {count} Min. gesehen} other {Vor {count} Min. gesehen}}",
+  "homeLastSeenHours": "{count, plural, one {Vor {count} Std. gesehen} other {Vor {count} Std. gesehen}}",
+  "homeLastSeenDays": "{count, plural, one {Vor {count} Tag gesehen} other {Vor {count} Tagen gesehen}}",
+  "homeRadioScanDetails": "{protocol} · {rssi} dBm",
+  "homeRadioScanMismatch": "{protocol} · {rssi} dBm\nAnderes Protokoll ausgewählt",
+  "homeYou": "Du",
+  "bridgeRoutesIntro": "Wähle die Verbindungen, die Nachrichten austauschen sollen. Jede Bridge funktioniert in beide Richtungen.",
+  "nodeDetailsProtocol": "Protokoll: {protocol}",
+  "nodeDetailsRadio": "Funkgerät: {name}",
+  "nodeDetailsLastSeen": "Zuletzt gesehen: {time}",
+  "nodeDetailsPositionUnknown": "Keine GPS-Position für diesen Knoten bekannt.",
+  "mapDeviceNodeCount": "{count, plural, =1{{name} · 1 Knoten} other{{name} · {count} Knoten}}",
+  "@nodeDetailsProtocol": {
+    "placeholders": {
+      "protocol": {
+        "type": "String"
+      }
+    }
+  },
+  "@nodeDetailsRadio": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@nodeDetailsLastSeen": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "@mapDeviceNodeCount": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "nodeDetailsUnknownId": "Keine Knotenkennung in dieser Nachricht.",
+  "notificationsTitle": "Neue Nachrichten melden",
+  "notificationsSubtitle": "Mitteilungen mit Absender und Nachrichtentext anzeigen.",
+  "notificationsPermissionDenied": "Mitteilungen sind deaktiviert. Erlaube sie in den Geräteeinstellungen für MeshEver.",
+  "notificationsBusy": "Berechtigung wird geprüft …",
+  "notificationsBackgroundHint": "Benachrichtigungen erscheinen nur, wenn die App eine neue Nachricht vom verbundenen Funkgerät empfängt.",
+  "runtimePositionUnsupported": "Diese Positionsoption wird von Meshtastic nicht unterstützt.",
+  "runtimePositionGpsUnavailable": "Dieses Funkgerät meldet kein verfügbares GPS.",
+  "runtimePositionIntervalRange": "Positionsintervalle und Mindestabstand müssen zwischen 0 und 4294967295 liegen.",
+  "runtimePositionAltitudeRange": "Die Höhe liegt außerhalb des gültigen Bereichs.",
+  "runtimePositionCoordinatesRequired": "Für eine feste Position sind gültige Breiten- und Längengrade erforderlich.",
+  "runtimePositionLocalReadbackMissing": "Die lokale Position wurde vom Funkgerät nicht zurückgelesen.",
+  "runtimePositionCheckDisconnected": "Die Positionsprüfung wurde durch die getrennte Verbindung beendet.",
+  "runtimeMeshCorePositionInvalid": "Ungültige MeshCore-Positionskoordinaten.",
+  "runtimeMeshCorePositionUnsupported": "MeshCore Companion unterstützt diese Positionseinstellung nicht überprüfbar.",
+  "runtimeMeshCorePositionCoordinatesRequired": "Feste MeshCore-Position benötigt Breiten- und Längengrad.",
+  "runtimeMeshCoreGpsUnavailable": "MeshCore hat keinen steuerbaren GPS-Empfänger gemeldet.",
+  "runtimeMeshCoreFixedPositionGpsOff": "Für eine feste MeshCore-Position muss Geräte-GPS ausgeschaltet sein.",
+  "runtimePositionSettingsUnverified": "Positionseinstellungen konnten nicht vollständig bestätigt werden; Änderungen können bereits wirksam sein. Bitte neu laden. {error}",
+  "@runtimePositionSettingsUnverified": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "positionTitle": "GPS & Position",
+  "positionDraftHelp": "Änderungen gelten erst nach dem Speichern auf dem Funkgerät.",
+  "positionGpsEnabled": "Geräte-GPS aktivieren",
+  "positionGpsUnavailable": "Das Funkgerät meldet kein steuerbares GPS.",
+  "positionFixed": "Feste Position verwenden",
+  "positionFixedHelp": "Eine feste Position ersetzt die laufende Geräte-GPS-Position.",
+  "positionLatitude": "Breitengrad",
+  "positionLongitude": "Längengrad",
+  "positionAltitude": "Höhe in Metern (optional)",
+  "positionAltitudeHelp": "Leer lassen, um die gespeicherte Höhe zu behalten.",
+  "positionSmart": "Smart Position aktivieren",
+  "positionSmartHelp": "Das Funkgerät berücksichtigt Bewegung und Mindestabstand bei Positionsmeldungen.",
+  "positionMinimumDistance": "Mindestabstand in Metern",
+  "positionMinimumInterval": "Mindestintervall in Sekunden",
+  "positionBroadcastInterval": "Positionsintervall in Sekunden",
+  "positionGpsInterval": "GPS-Abfrageintervall in Sekunden",
+  "positionDefaultHelp": "0 verwendet den Gerätestandard.",
+  "positionShare": "Position in MeshCore-Announce teilen",
+  "positionShareHelp": "Steuert die Positionsangabe bei künftigen Announce-Nachrichten. Speichern sendet kein Announce.",
+  "positionSave": "Position speichern",
+  "positionSaveBroadcastHelp": "Das Speichern einer festen Meshtastic-Position kann sofort eine Positionsmeldung senden.",
+  "positionPhoneTitle": "Smartphone-Position übernehmen",
+  "positionPhoneHelp": "Einmalig abfragen und als feste Position vormerken. Keine laufende Ortung; erst Speichern überträgt den Entwurf ans Funkgerät.",
+  "positionPhoneAccuracy": "Genauigkeit",
+  "positionApproximate": "Ungefähr",
+  "positionPrecise": "Genau",
+  "positionPhoneLoading": "Smartphone-Position wird abgerufen …",
+  "positionPhoneApproximateDraft": "Ungefähre Position übernommen. Zum Übertragen auf das Funkgerät bitte speichern.",
+  "positionPhonePreciseDraft": "Genaue Position übernommen. Zum Übertragen auf das Funkgerät bitte speichern.",
+  "positionPhonePermissionDenied": "Standortzugriff ist nicht erlaubt. Bitte in den Geräteeinstellungen für MeshEver freigeben.",
+  "positionPhoneDisabled": "Die Ortungsdienste des Smartphones sind deaktiviert.",
+  "positionPhonePrecisionDenied": "Eine genaue Position ist nicht freigegeben. Bitte „Ungefähr“ wählen oder die genaue Ortung in den Geräteeinstellungen erlauben.",
+  "positionPhoneUnavailable": "Die Smartphone-Position ist gerade nicht verfügbar. Bitte erneut versuchen.",
+  "positionPhoneTimeout": "Die Standortabfrage hat zu lange gedauert. Bitte erneut versuchen.",
+  "positionPhoneUnsupported": "Die Positionsübernahme ist auf diesem Gerät nicht verfügbar.",
+  "runtimeReceived": "Empfangen",
+  "runtimeReceivedMqtt": "Empfangen via MQTT",
+  "runtimeSettingsConnectionChanged": "Verbindung geändert. Einstellungen erneut laden.",
+  "runtimeSettingsDeviceChanged": "Gerät geändert. Einstellungen erneut laden.",
+  "runtimeConnectForSettings": "Funkgerät für Einstellungen verbinden.",
+  "runtimeRadioBusy": "Funkgerät ist beschäftigt. Bitte kurz warten.",
+  "runtimeBridgeSavedUnavailable": "Bridge angehalten: Die gespeicherten Geräte oder Kanäle sind nicht verfügbar.",
+  "runtimeDeviceAlreadyAssigned": "Dieses Funkgerät ist bereits dem anderen Platz zugeordnet.",
+  "runtimeRadioNotReady": "Funkgerät ist noch nicht bereit.",
+  "runtimeHandoffPending": "Wird an Funkgerät übergeben …",
+  "runtimeHandoffUnconfirmed": "Übergabe nicht bestätigt",
+  "runtimeMeshCoreConnectionEnded": "MeshCore-Verbindung wurde beendet.",
+  "runtimeBridgeForwardCancelled": "Bridge-Weiterleitung abgebrochen.",
+  "runtimeMeshCoreResponseTimeout": "MeshCore antwortet nicht; bitte erneut verbinden.",
+  "runtimeMeshCoreInvalidLora": "Ungültige MeshCore-LoRa-Einstellungen.",
+  "runtimeMeshCoreChannelKeyLength": "MeshCore-Kanalschlüssel müssen 16 Bytes lang sein.",
+  "runtimeMeshCoreFullPublicKey": "MeshCore benötigt einen vollständigen öffentlichen Schlüssel.",
+  "runtimeMeshCoreInvalidContact": "Ungültige MeshCore-Kontaktantwort.",
+  "runtimeMeshCoreEmptyResponse": "Leere MeshCore-Antwort.",
+  "runtimeMeshCoreUnexpectedResponse": "Unvollständige oder unerwartete MeshCore-Antwort.",
+  "runtimeMessageEmptyOrNull": "Nachricht darf nicht leer sein oder Nullzeichen enthalten.",
+  "runtimeMeshCoreNameLength": "MeshCore-Namen dürfen höchstens 31 UTF-8-Bytes und keine Nullzeichen enthalten.",
+  "runtimeTimestampOutOfRange": "Zeitstempel liegt außerhalb des Protokollbereichs.",
+  "runtimeMeshCoreConnectionClosed": "MeshCore-Verbindung wurde geschlossen.",
+  "runtimeMeshCoreConnectCancelled": "MeshCore-Verbindungsaufbau wurde abgebrochen.",
+  "runtimeMeshCoreBluetoothLost": "Bluetooth-Verbindung zum MeshCore-Gerät unterbrochen.",
+  "runtimeBluetoothServicesChanged": "Bluetooth-Dienste wurden geändert. Bitte erneut verbinden.",
+  "runtimeMeshCoreServiceMissing": "Dieses Gerät bietet keinen MeshCore-Companion-Dienst an.",
+  "runtimeMeshCoreCharacteristicsMissing": "MeshCore-Bluetooth-Eigenschaften fehlen.",
+  "runtimeMeshCoreContactsStartIncomplete": "Unvollständiger MeshCore-Kontaktlistenanfang.",
+  "runtimeMeshCoreContactsEndIncomplete": "Unvollständiger MeshCore-Kontaktlistenabschluss.",
+  "runtimeMeshCoreUnexpectedChannel": "MeshCore hat einen unerwarteten Kanal zurückgegeben.",
+  "runtimeMeshCoreNotReady": "MeshCore ist noch nicht bereit.",
+  "runtimeMeshCoreSettingsAlreadyBusy": "MeshCore-Einstellungen werden bereits bearbeitet.",
+  "runtimeSettingsReloadAfterConnectionChange": "Die Verbindung hat sich geändert. Bitte Einstellungen neu laden.",
+  "runtimeMeshCoreShortNameUnsupported": "MeshCore unterstützt keinen separaten Kurznamen.",
+  "runtimeMeshCoreInvalidChannel": "Ungültiger MeshCore-Kanal.",
+  "runtimeMeshCoreChannelRolesUnsupported": "MeshCore unterscheidet nicht zwischen primären und sekundären Kanälen.",
+  "runtimeMeshCoreLoraFields": "MeshCore verwendet Frequenz, Bandbreite, SF und Coding Rate.",
+  "runtimeMeshCoreRepeatUnknown": "MeshCore hat den bestehenden Wiederholungsmodus nicht gemeldet; LoRa-Änderung abgebrochen.",
+  "runtimeMeshCoreAdminKeysUnsupported": "MeshCore Companion bietet keine Liste von Admin-Public-Keys an.",
+  "runtimeMeshCoreReadbackMismatch": "MeshCore hat die Änderung nicht vollständig bestätigt. Bitte die neu gelesenen Einstellungen prüfen.",
+  "runtimeMeshCoreSettingsVerified": "Vom Funkgerät gespeichert und zurückgelesen.",
+  "runtimeMeshCoreSettingsBusy": "MeshCore-Einstellungen werden bearbeitet. Bitte kurz warten.",
+  "runtimeMeshCoreUnknownRecipient": "MeshCore-Empfänger ist kein bekannter Kontakt.",
+  "runtimeMeshCoreAmbiguousRecipient": "MeshCore-Empfänger ist anhand seines Schlüsselpräfixes nicht eindeutig.",
+  "runtimeMeshCoreChannelNotConfigured": "Dieser MeshCore-Kanal ist nicht eingerichtet.",
+  "runtimeMeshCoreSendReceiptIncomplete": "Unvollständige MeshCore-Sendebestätigung.",
+  "runtimeMeshCoreHandoffAccepted": "Vom Funkgerät angenommen; Zustellung unbestätigt.",
+  "runtimeMeshCoreStillConnected": "MeshCore-Gerät ist weiterhin über Bluetooth verbunden.",
+  "runtimeDeviceConnectionEnded": "Geräteverbindung wurde beendet.",
+  "runtimeSettingsRequestUnconfirmed": "Das Gerät hat die Einstellungsanfrage nicht bestätigt.",
+  "runtimeSettingsSendTimeout": "Der Einstellungsauftrag konnte nicht rechtzeitig übertragen werden.",
+  "runtimeSettingsRequestEnded": "Einstellungsanfrage wurde beendet.",
+  "runtimeSettingsRequestRejected": "Das Gerät hat die Einstellungsanfrage abgelehnt.",
+  "runtimeSettingsConnectionLost": "Verbindung während der Geräteeinstellung getrennt.",
+  "runtimeMeshtasticConnectForSettings": "Meshtastic muss für Einstellungen verbunden sein.",
+  "runtimeSettingsRequestBusy": "Eine Einstellungsanfrage läuft bereits.",
+  "runtimeSettingsOldConnection": "Die Einstellungen gehören zu einer früheren Verbindung. Bitte neu laden.",
+  "runtimeMeshtasticReadbackMismatch": "Das Gerät hat abweichende Einstellungen zurückgegeben. Bitte neu laden.",
+  "runtimeMeshtasticSettingsVerified": "Vom Gerät erneut gelesen und bestätigt.",
+  "runtimeSettingsPendingReconnect": "Verbindung nach dem Speicherauftrag getrennt. Das Gerät kann neu starten. Nach der Wiederverbindung neu laden, um die Übernahme zu prüfen.",
+  "runtimeRadioDisposed": "Funkgerät wurde freigegeben.",
+  "runtimeConnectCancelled": "Verbindungsversuch wurde abgebrochen.",
+  "runtimeBluetoothDisconnected": "Bluetooth-Verbindung getrennt.",
+  "runtimeOwnNodeIdMissing": "Das Gerät hat keine eigene Node-ID geliefert.",
+  "runtimeMeshtasticNotReady": "Meshtastic ist noch nicht bereit.",
+  "runtimeChannelInactive": "Dieser Kanal ist am Gerät nicht aktiv.",
+  "runtimeTransmitDisabled": "Senden ist in der Funkkonfiguration deaktiviert.",
+  "runtimeRadioNotSendReady": "Das Funkgerät ist nicht sendebereit.",
+  "runtimeBluetoothHandoff": "Per Bluetooth an das Gerät übergeben",
+  "runtimeConfigurationTimeout": "Zeitüberschreitung beim Laden der Gerätedaten.",
+  "runtimeBluetoothCleanupIncomplete": "Bluetooth-Verbindung konnte nicht vollständig beendet werden.",
+  "runtimeConnectionEndedMeanwhile": "Verbindung wurde zwischenzeitlich beendet.",
+  "runtimeSettingsCommandCancelled": "Einstellungsauftrag wurde abgebrochen.",
+  "runtimeMeshtasticInvalidNodeId": "Ungültige Meshtastic Node-ID.",
+  "runtimePrimaryChannel": "Primärkanal",
+  "runtimeMeshtasticChannelSlots": "Meshtastic hat Kanalplätze 0 bis 7.",
+  "runtimeMeshtasticChannelKeyLength": "Der Kanalschlüssel muss 0, 1, 16 oder 32 Bytes haben.",
+  "runtimeSelectAnotherPrimary": "Zuerst einen anderen Kanal als Primärkanal wählen.",
+  "runtimeInvalidRegionPreset": "Ungültige Region oder ungültiges Modem-Preset.",
+  "runtimeInvalidModulation": "Ungültige Bandbreite, Spreizfaktor oder Coderate.",
+  "runtimeInvalidFrequencyPowerHop": "Frequenzplatz, Sendeleistung oder Hop-Limit ist ungültig.",
+  "runtimeAdminIdentityIncomplete": "Das Gerät liefert seine bestehende Geräteidentität nicht vollständig. Admin-Schlüssel können deshalb nicht sicher geändert werden.",
+  "runtimeAdminKeyLimits": "Bis zu drei Admin-Schlüssel mit jeweils 32 Bytes sind erlaubt.",
+  "runtimeAdminKeysDuplicate": "Admin-Schlüssel dürfen nicht doppelt vorkommen.",
+  "runtimeManagedDeviceNeedsAdminKey": "Ein verwaltetes Gerät benötigt mindestens einen Admin-Schlüssel.",
+  "runtimeMeshtasticServicesChanged": "Die Bluetooth-Dienste wurden geändert. Bitte neu verbinden.",
+  "runtimeMeshtasticServiceMissing": "Meshtastic BLE-Dienst fehlt.",
+  "runtimeMeshtasticServiceReadWriteMissing": "Meshtastic BLE-Dienst unterstützt kein Lesen/Schreiben.",
+  "runtimeBleNotReady": "BLE ist noch nicht bereit.",
+  "runtimeBlePacketTooLarge": "BLE-Paket ist zu groß.",
+  "runtimeBluetoothMtuTooSmall": "Bluetooth-MTU ist für diese Nachricht zu klein.",
+  "runtimeBluetoothConnectionEnded": "Bluetooth-Verbindung wurde beendet.",
+  "runtimeBluetoothConnectCancelled": "Bluetooth-Verbindungsversuch abgebrochen.",
+  "runtimeBluetoothConnectionMonitorEnded": "Bluetooth-Verbindungsüberwachung beendet.",
+  "runtimeBluetoothUnavailableOrDenied": "Bluetooth ist nicht verfügbar oder nicht erlaubt.",
+  "runtimeBluetoothAdapterMonitorEnded": "Bluetooth-Adapterüberwachung beendet.",
+  "runtimeSettingsUnsupported": "Geräteeinstellungen nicht unterstützt.",
+  "runtimeBluetoothLeUnsupported": "Bluetooth LE ist auf diesem Gerät nicht verfügbar.",
+  "runtimeBluetoothPermissionMissing": "Bluetooth-Zugriff fehlt. Bitte MeshEver in den Geräteeinstellungen erlauben.",
+  "runtimeBluetoothEnable": "Bitte Bluetooth in den Geräteeinstellungen einschalten.",
+  "runtimeBluetoothUnavailable": "Bluetooth ist derzeit nicht verfügbar.",
+  "runtimeBluetoothPermissionTimeout": "Bluetooth-Freigabe wurde nicht abgeschlossen.",
+  "runtimeIosBackgroundExpired": "Hintergrundzeit abgelaufen; ausstehende Weiterleitung verworfen.",
+  "runtimeDeviceSelectionChanged": "Geräteauswahl geändert.",
+  "runtimeStopBridgeBeforeChannelChange": "Bridge vor Kanalwechsel anhalten.",
+  "runtimeChannelSelectionChanged": "Kanalauswahl geändert.",
+  "runtimeBridgeRequiresDevicesChannels": "Zwei verbundene Geräte und gültige Kanäle erforderlich.",
+  "runtimeBridgeStopped": "Bridge angehalten.",
+  "runtimeBluetoothWakeExpired": "Bluetooth-Wachzeit abgelaufen; ausstehende Weiterleitung verworfen.",
+  "runtimeBridgeDeviceChanged": "Verbundenes Gerät geändert; Bridge angehalten.",
+  "runtimeBridgeConnectionChanged": "Verbindung geändert; ausstehende Weiterleitung verworfen.",
+  "runtimeBridgeReceptionInterrupted": "Nachrichtenempfang unterbrochen; ausstehende Weiterleitung verworfen.",
+  "runtimeBridgeAlreadyForwarded": "Bereits über eine MeshEver-Bridge weitergeleitet.",
+  "runtimeDuplicateMessage": "Doppelte Nachricht.",
+  "runtimeBridgeTextTooLong": "Text mit Bridge-Kennung ist für das Zielgerät zu lang.",
+  "runtimeBridgeQueueFull": "Warteschlange für das Zielgerät ist voll.",
+  "runtimeIosBackgroundDenied": "Das Betriebssystem hat keine zusätzliche Hintergrundzeit gewährt.",
+  "runtimeIosNativeMissing": "Hintergrundausführung ist auf diesem Gerät nicht verfügbar.",
+  "runtimeBridgeTextTooLongAfterChange": "Text ist nach Zieländerung zu lang.",
+  "runtimeBridgeForwarding": "Wird weitergeleitet.",
+  "runtimeBridgeHandedOff": "An Zielgerät übergeben.",
+  "runtimeBridgeEnded": "Bridge beendet.",
+  "runtimeHandoffBeforeRestartUnconfirmed": "Übergabe vor App-Neustart nicht bestätigt",
+  "runtimeSavedChannel": "Gespeicherter Kanal {channel}",
+  "@runtimeSavedChannel": {
+    "placeholders": {
+      "channel": {
+        "type": "int"
+      }
+    }
+  },
+  "runtimeChannel": "Kanal {channel}",
+  "@runtimeChannel": {
+    "placeholders": {
+      "channel": {
+        "type": "int"
+      }
+    }
+  },
+  "runtimeReceiveFailed": "Nachrichtenempfang fehlgeschlagen: {error}",
+  "@runtimeReceiveFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeChatLoadFailed": "Chatverlauf konnte nicht geladen werden: {error}",
+  "@runtimeChatLoadFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeChatSaveFailed": "Chatverlauf konnte nicht gespeichert werden: {error}",
+  "@runtimeChatSaveFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeBridgeLoadFailed": "Bridge konnte nicht geladen werden: {error}",
+  "@runtimeBridgeLoadFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeBridgeSaveFailed": "Bridge konnte nicht gespeichert werden: {error}",
+  "@runtimeBridgeSaveFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeRadiosLoadFailed": "Gespeicherte Funkgeräte konnten nicht geladen werden: {error}",
+  "@runtimeRadiosLoadFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeRadiosSaveFailed": "Funkgeräte konnten nicht gespeichert werden: {error}",
+  "@runtimeRadiosSaveFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeProtocolChangeFailed": "Protokollwechsel fehlgeschlagen: {error}",
+  "@runtimeProtocolChangeFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeBluetoothScanStopFailed": "Bluetooth-Suche konnte nicht beendet werden: {error}",
+  "@runtimeBluetoothScanStopFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeConnectionFailed": "Verbindung fehlgeschlagen: {error}",
+  "@runtimeConnectionFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeDisconnectFailed": "Trennen fehlgeschlagen: {error}",
+  "@runtimeDisconnectFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeSendUnconfirmed": "Senden nicht bestätigt: {error}. Die Nachricht kann bereits übergeben worden sein. Kein automatischer Neuversand.",
+  "@runtimeSendUnconfirmed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeMeshCoreCommandRejected": "MeshCore hat den Befehl abgelehnt (Code {code}).",
+  "@runtimeMeshCoreCommandRejected": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeTxPowerRange": "Sendeleistung muss zwischen -9 und {maximum} dBm liegen.",
+  "@runtimeTxPowerRange": {
+    "placeholders": {
+      "maximum": {
+        "type": "int"
+      }
+    }
+  },
+  "runtimeMeshCoreTextLimit": "MeshCore erlaubt hier maximal {limit} UTF-8-Bytes.",
+  "@runtimeMeshCoreTextLimit": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "runtimeErrorWithCleanupFailure": "{error}; Bluetooth konnte nicht getrennt werden: {cleanupError}",
+  "@runtimeErrorWithCleanupFailure": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      },
+      "cleanupError": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeMeshCoreSettingsUnverified": "MeshCore-Einstellungen konnten nicht vollständig geprüft werden; Änderungen können bereits wirksam sein. Bitte neu laden. {error}",
+  "@runtimeMeshCoreSettingsUnverified": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeBluetoothCommandLimit": "Bluetooth erlaubt aktuell {limit} Bytes je Befehl; bitte Nachricht kürzen oder erneut verbinden.",
+  "@runtimeBluetoothCommandLimit": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "runtimeBluetoothDisconnectFailed": "Bluetooth konnte nicht getrennt werden: {error}",
+  "@runtimeBluetoothDisconnectFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeSettingsRejected": "Geräteeinstellung abgelehnt: {code}.",
+  "@runtimeSettingsRejected": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeTextLength": "Die Nachricht muss 1–{limit} UTF-8-Bytes haben.",
+  "@runtimeTextLength": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "runtimeSendFailed": "Senden fehlgeschlagen: {error}",
+  "@runtimeSendFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimePacketRejected": "Gerät hat Paket {packetId} abgelehnt (Code {code}).",
+  "@runtimePacketRejected": {
+    "placeholders": {
+      "packetId": {
+        "type": "int"
+      },
+      "code": {
+        "type": "int"
+      }
+    }
+  },
+  "runtimeRadioDeliveryFailed": "Funkzustellung fehlgeschlagen: {code}.",
+  "@runtimeRadioDeliveryFailed": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeBluetoothCleanupFailed": "Bluetooth konnte nicht sauber getrennt werden: {error}",
+  "@runtimeBluetoothCleanupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeNameLength": "{label} muss {minimum}–{maximum} UTF-8-Bytes ohne Steuerzeichen haben.",
+  "@runtimeNameLength": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "minimum": {
+        "type": "int"
+      },
+      "maximum": {
+        "type": "int"
+      }
+    }
+  },
+  "runtimeBleCharacteristicMissing": "BLE-Charakteristik {uuid} fehlt.",
+  "@runtimeBleCharacteristicMissing": {
+    "placeholders": {
+      "uuid": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeBluetoothScanFailed": "Bluetooth-Suche fehlgeschlagen: {error}",
+  "@runtimeBluetoothScanFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeBluetoothStatusFailed": "Bluetooth-Status fehlgeschlagen: {error}",
+  "@runtimeBluetoothStatusFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeBluetoothWakeExpiredReason": "Bluetooth-Wachzeit abgelaufen; ausstehende Weiterleitung verworfen. {error}",
+  "@runtimeBluetoothWakeExpiredReason": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeIosNativeExecutionFailed": "Hintergrundausführung fehlgeschlagen ({code}).",
+  "@runtimeIosNativeExecutionFailed": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeBackgroundTimeFailed": "Zusätzliche Hintergrundzeit fehlgeschlagen: {error}",
+  "@runtimeBackgroundTimeFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeHandoffFailed": "Übergabe fehlgeschlagen: {error}",
+  "@runtimeHandoffFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimePendingHandoffUnconfirmed": "{detail} Laufende Übergabe nicht bestätigt.",
+  "@runtimePendingHandoffUnconfirmed": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeUnknownCode": "unbekannt",
+  "runtimeNameLabel": "Name",
+  "runtimeShortNameLabel": "Kurzname",
+  "runtimeChannelNameLabel": "Kanalname",
+  "runtimeLegacyHandoffComplete": "An Funkgerät übergeben",
+  "runtimeLegacyRadioAccepted": "Vom Funkgerät angenommen",
+  "runtimeMeshCoreInvalidPathHash": "Ungültige MeshCore-Pfadkennung.",
+  "runtimeMeshCorePathHashUnsupported": "Diese MeshCore-Firmware unterstützt keine überprüfbare Pfadkennung.",
+  "runtimeNotificationsUpdateFailed": "Benachrichtigungen konnten nicht aktualisiert werden: {error}",
+  "runtimeNotificationShowFailed": "Benachrichtigung konnte nicht angezeigt werden: {error}",
+  "@runtimeNotificationsUpdateFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "@runtimeNotificationShowFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsBindingLost": "Die Gerätezuordnung hat sich geändert. Öffne die Einstellungen des gewünschten Geräts erneut.",
+  "settingsDeviceChanged": "Das Funkgerät hat sich geändert.",
+  "settingsReadPending": "Einstellungen erneut vom Gerät gelesen. Prüfe die zuvor unbestätigte Änderung.",
+  "settingsReadFailed": "Einstellungen konnten nicht geladen werden: {error}",
+  "@settingsReadFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsVerified": "Änderung bestätigt. {description}",
+  "@settingsVerified": {
+    "placeholders": {
+      "description": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsPending": "Noch nicht bestätigt. {description} Nach der Wiederverbindung erneut lesen; kein automatischer Neuversand.",
+  "@settingsPending": {
+    "placeholders": {
+      "description": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsSavedNotice": "Änderung bestätigt. Die Bridge bleibt ausgeschaltet.",
+  "settingsPendingNotice": "Übergabe noch nicht bestätigt. Nach der Wiederverbindung erneut lesen.",
+  "settingsSaveFailed": "Änderung nicht bestätigt: {error} Vor einem weiteren Versuch erneut vom Gerät lesen.",
+  "@settingsSaveFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsTitle": "{slot} einstellen",
+  "@settingsTitle": {
+    "placeholders": {
+      "slot": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsScopeHelp": "Jeder Bereich wird einzeln gespeichert. Beim Speichern wird die Bridge ausgeschaltet und bleibt anschließend aus.",
+  "settingsReadAgain": "Erneut vom Gerät lesen",
+  "settingsSaving": "Änderung wird geprüft …",
+  "settingsLoading": "Einstellungen werden gelesen …",
+  "settingsWrongDevice": "Diese Einstellungsseite ist nicht mehr mit ihrem Gerät verbunden.",
+  "settingsWaiting": "Warte auf das Funkgerät. Nach der Wiederverbindung werden die Einstellungen neu gelesen.",
+  "settingsUnsupported": "Dieses Funkgerät stellt keine Einstellungen bereit.",
+  "settingsDeviceName": "Gerätename",
+  "settingsName": "Name",
+  "settingsByteLimit": "Bis zu {max} UTF-8-Bytes",
+  "@settingsByteLimit": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsShortName": "Kurzname",
+  "settingsSaveName": "Namen speichern",
+  "settingsChannels": "Kanäle",
+  "settingsChannelSlot": "Kanalplatz",
+  "settingsChannelName": "Kanalname",
+  "settingsChannelRole": "Kanalrolle",
+  "settingsRoleDisabled": "Deaktiviert",
+  "settingsRolePrimary": "Primär",
+  "settingsRoleSecondary": "Sekundär",
+  "settingsChannelEnabled": "Kanal aktiv",
+  "settingsChannelKey": "Kanalschlüssel",
+  "settingsEncryption": "Verschlüsselung",
+  "settingsEncryptionPublic": "Standardschlüssel",
+  "settingsEncryptionNone": "Leer",
+  "settingsEncryptionExisting": "1 Byte",
+  "settingsEncryption128": "128 Bit",
+  "settingsEncryption256": "256 Bit",
+  "settingsKeyHelp": "Schlüssel unverändert zwischen Geräten kopieren oder neu erzeugen.",
+  "settingsKeyNeedsSave": "Neuer Schlüssel vorbereitet. Erst „Kanal speichern“ überträgt ihn auf das Funkgerät.",
+  "settingsHideKey": "Schlüssel verbergen",
+  "settingsShowKey": "Schlüssel anzeigen",
+  "settingsGenerateKey": "Neuen Schlüssel erzeugen",
+  "settingsSaveChannel": "Kanal speichern",
+  "settingsInvalidKey": "Bitte einen gültigen Schlüssel eingeben.",
+  "settingsKeyLength": "Der Schlüssel muss zur gewählten Verschlüsselung passen.",
+  "settingsKey128Required": "Bitte einen gültigen 128-Bit-Schlüssel eingeben.",
+  "settingsLoRa": "LoRa-Funkeinstellungen",
+  "settingsRegion": "Region",
+  "settingsUsePreset": "Modem-Preset verwenden",
+  "settingsPreset": "Modem-Preset",
+  "settingsFrequency": "Frequenz (MHz)",
+  "settingsBandwidth": "Bandbreite (kHz)",
+  "settingsBandwidthValues": "Gültig: 20 / 31,25 / 62,5 / 125 / 203,125 / 250 / 406,25 / 500 / 812,5 / 1625",
+  "settingsSpreadingFactor": "Spreading Factor",
+  "settingsCodingRate": "Coding Rate · Nenner von 4/…",
+  "settingsTxPower": "Sendeleistung (dBm)",
+  "settingsFrequencySlot": "Frequenzplatz",
+  "settingsHopLimit": "Hop-Limit",
+  "settingsTxEnabled": "Funkübertragung aktiv",
+  "settingsSaveLoRa": "LoRa speichern",
+  "settingsUnknownOption": "Unbekannt ({value})",
+  "@settingsUnknownOption": {
+    "placeholders": {
+      "value": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsSelectOption": "Bitte auswählen.",
+  "settingsPublicKeys": "Öffentliche Schlüssel",
+  "settingsOwnPublicKey": "Eigener öffentlicher Schlüssel",
+  "settingsNotReported": "Nicht gemeldet.",
+  "settingsAdminKeys": "Öffentliche Admin-Schlüssel",
+  "settingsAdminHelp": "Bis zu drei öffentliche Admin-Schlüssel mit je 256 Bit. Ein leeres Feld entfernt diesen Eintrag.",
+  "settingsHideAdmins": "Admin-Schlüssel verbergen",
+  "settingsShowAdmins": "Admin-Schlüssel anzeigen",
+  "settingsAdminKey": "Admin {number}",
+  "@settingsAdminKey": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsAdminKeyInvalid": "Bitte einen gültigen öffentlichen 256-Bit-Admin-Schlüssel eingeben.",
+  "settingsSaveAdmins": "Admin-Schlüssel speichern",
+  "settingsDuplicateAdmins": "Admin-Schlüssel dürfen nicht doppelt vorkommen.",
+  "settingsNameRequired": "Bitte einen Namen eingeben.",
+  "settingsControlCharacters": "Steuerzeichen sind nicht erlaubt.",
+  "settingsNameTooLong": "Höchstens {max} UTF-8-Bytes erlaubt.",
+  "@settingsNameTooLong": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsIntegerRange": "Ganze Zahl zwischen {min} und {max} eingeben.",
+  "@settingsIntegerRange": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsNumberRange": "Wert zwischen {min} und {max} eingeben.",
+  "@settingsNumberRange": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "mapTilesError": "Kartenkacheln konnten nicht geladen werden. Prüfe die Internetverbindung.",
+  "mapUnavailable": "Die Karte ist gerade nicht verfügbar.",
+  "mapNoPositions": "Noch keine Positionen",
+  "mapNoPositionsDescription": "Knoten erscheinen hier, sobald dein Funkgerät ihre GPS-Position oder eine festgelegte Position kennt.",
+  "mapIphoneOnly": "Die Karte ist auf diesem Gerät nicht verfügbar.",
+  "mapStandard": "Karte",
+  "mapSatellite": "Satellit",
+  "mapFitAll": "Alle Knoten zeigen",
+  "mapNodeCount": "{slot} · {count} Knoten",
+  "@mapNodeCount": {
+    "placeholders": {
+      "slot": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsPublicKeyHelp": "Standardschlüssel und 1-Byte-Schlüssel sind öffentlich bekannt.",
+  "settingsMeshCoreEncryption": "AES · 128 Bit",
+  "settingsCommunityPreset": "Community-Funkprofil",
+  "settingsCustomPreset": "Individuell",
+  "settingsPresetSearch": "Funkprofil suchen",
+  "settingsNoPresetMatches": "Keine passenden Funkprofile.",
+  "settingsCommunityPresetHelp": "Ein Funkprofil füllt Frequenz, Bandbreite, Spreading Factor und Coding Rate aus. Erst „LoRa speichern“ überträgt diese Werte.",
+  "settingsPresetParameters": "{frequency} MHz · {bandwidth} kHz · SF {sf} · CR 4/{cr}",
+  "settingsClosePresetPicker": "Schließen",
+  "@settingsPresetParameters": {
+    "placeholders": {
+      "frequency": {
+        "type": "String"
+      },
+      "bandwidth": {
+        "type": "String"
+      },
+      "sf": {
+        "type": "String"
+      },
+      "cr": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsPresetUnsupported": "Dieses Funkprofil benötigt eine neuere Firmware mit konfigurierbarer Pfad-Hash-Länge.",
+  "chatUnreadCount": "{count, plural, =0{Keine ungelesenen Nachrichten} =1{1 ungelesene Nachricht} other{{count} ungelesene Nachrichten}}",
+  "chatNewMessage": "Neu",
+  "@chatUnreadCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "runtimeUnexpectedError": "Das hat leider nicht geklappt. Bitte erneut versuchen.",
+  "runtimeDeviceUnreachable": "Das Funkgerät ist nicht erreichbar. Prüfe, ob es eingeschaltet und in der Nähe ist.",
+  "runtimeBluetoothPairingFailed": "Die Bluetooth-Kopplung konnte nicht abgeschlossen werden. Bitte erneut verbinden und die PIN am Funkgerät prüfen.",
+  "runtimeBluetoothFailed": "Die Bluetooth-Verbindung konnte nicht hergestellt oder aufrechterhalten werden. Bitte erneut verbinden.",
+  "runtimeRequestTimedOut": "Die Antwort hat zu lange gedauert. Bitte erneut versuchen.",
+  "runtimeRecipientUnreachable": "Die Zustellung wurde nicht bestätigt. Der Empfänger ist möglicherweise nicht erreichbar.",
+  "runtimeMessageEncryptionFailed": "Die Nachricht konnte nicht verschlüsselt werden. Prüfe die Schlüssel für den Empfänger.",
+  "runtimeRadioSendWait": "Das Funkgerät muss vor dem nächsten Senden warten. Bitte später erneut versuchen.",
+  "runtimeMessageRejected": "Das Funkgerät konnte die Nachricht nicht zustellen.",
+  "runtimeCommandRejected": "Das Funkgerät hat die Anfrage abgelehnt. Bitte die Einstellungen prüfen.",
+  "runtimeBluetoothServiceIncomplete": "Das Funkgerät stellt nicht alle benötigten Bluetooth-Funktionen bereit. Bitte Firmware und ausgewähltes Protokoll prüfen.",
+  "runtimeBackgroundUnavailable": "Die Weiterleitung im Hintergrund ist momentan nicht verfügbar. Öffne MeshEver und versuche es erneut.",
+  "chatReplyAction": "Antworten",
+  "chatRetryAction": "Erneut senden",
+  "chatCancelReply": "Antwort verwerfen",
+  "chatReplyingTo": "Antwort an {name}",
+  "chatOriginalUnavailable": "Ursprüngliche Nachricht nicht verfügbar",
+  "@chatReplyingTo": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "runtimeSendUnconfirmedNoDetails": "Senden nicht bestätigt. Die Nachricht kann bereits übergeben worden sein. Kein automatischer Neuversand.",
+  "runtimeReplyInvalid": "Die Antwort konnte keiner Nachricht zugeordnet werden. Bitte die Nachricht erneut auswählen.",
+  "mapPhoneLocation": "Mein Standort",
+  "mapPhoneLocationApproximate": "Mein Standort (ungefähr)",
+  "mapLocatePhone": "Zum Handy-Standort",
+  "chatSending": "Wird gesendet …",
+  "chatSendFailed": "Senden fehlgeschlagen",
+  "chatChannelSent": "Gesendet · Kanal ohne Empfangsbestätigung",
+  "chatHeardRepeats": "Im Funknetz zurückgehört ({count}×)",
+  "runtimeMeshCoreChannelAccepted": "Vom Funkgerät angenommen; Kanalnachrichten haben keine Empfangsbestätigung.",
+  "runtimeMeshCoreDirectAccepted": "Vom Funkgerät angenommen; warte auf Empfangsbestätigung.",
+  "homeCancelConnection": "Verbindungsversuch abbrechen",
+  "@chatHeardRepeats": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsMoreDevice": "Weitere Geräteeinstellungen",
+  "settingsModuleGroups": "Moduleinstellungen",
+  "settingsGroupHelp": "Die Werte werden direkt vom Gerät gelesen. Die verfügbaren Felder hängen von Firmware und Hardware ab. Änderungen können das Gerät neu starten oder Bluetooth trennen.",
+  "settingsSaveGroup": "Änderungen speichern",
+  "settingsNoChanges": "Keine Änderungen",
+  "settingsAddEntry": "Eintrag hinzufügen",
+  "settingsRemoveEntry": "Eintrag entfernen",
+  "settingsListHelp": "Ein Wert pro Zeile",
+  "settingsFieldReadOnly": "Nur lesbar",
+  "settingsInvalidValue": "Ungültiger Wert",
+  "settingsGroupUser": "Benutzer und Geräteidentität",
+  "settingsGroupDevice": "Gerät und Rolle",
+  "settingsGroupPosition": "Position und GPS",
+  "settingsGroupPower": "Energie und Stromsparmodus",
+  "settingsGroupNetwork": "Netzwerk und WLAN",
+  "settingsGroupDisplay": "Display",
+  "settingsGroupLoRa": "LoRa und Funk",
+  "settingsGroupBluetooth": "Bluetooth",
+  "settingsGroupSecurity": "Sicherheit",
+  "settingsGroupDeviceUi": "Geräteoberfläche",
+  "settingsGroupMqtt": "MQTT",
+  "settingsGroupSerial": "Serielle Schnittstelle",
+  "settingsGroupNotification": "Externe Benachrichtigung",
+  "settingsGroupStoreForward": "Store & Forward",
+  "settingsGroupRangeTest": "Reichweitentest",
+  "settingsGroupTelemetry": "Telemetrie und Sensoren",
+  "settingsGroupCannedMessages": "Vorgefertigte Nachrichten",
+  "settingsGroupAudio": "Audio",
+  "settingsGroupRemoteHardware": "Hardware-Pins",
+  "settingsGroupNeighborInfo": "Nachbarinformationen",
+  "settingsGroupAmbientLighting": "Beleuchtung",
+  "settingsGroupDetectionSensor": "Erkennungssensor",
+  "settingsGroupPaxcounter": "Personenzähler",
+  "settingsGroupStatusMessage": "Statusnachricht",
+  "settingsGroupTrafficManagement": "Datenverkehr",
+  "settingsGroupTak": "TAK",
+  "settingsGroupMeshBeacon": "Mesh-Beacon",
+  "settingsGroupRingtone": "Klingelton",
+  "settingsGroupOtherParams": "Kontakte, Datenschutz und Bestätigungen",
+  "settingsGroupTuning": "Funk-Timing",
+  "settingsGroupAutoAdd": "Automatische Kontakte",
+  "settingsGroupCustom": "Geräte- und Sensoroptionen",
+  "settingsGroupRepeater": "Repeater-Modus",
+  "settingsGroupScope": "Flood-Scope",
+  "settingsGroupPin": "Bluetooth-PIN ändern",
+  "settingsPinUnverified": "Die Firmware bestätigt den PIN-Auftrag. Der neue PIN lässt sich erst beim erneuten Koppeln prüfen.",
+  "chatAckTimeout": "Keine Empfangsbestätigung",
+  "chatWaitingAck": "Warte auf Empfangsbestätigung",
+  "settingsDiscardTitle": "Änderungen verwerfen?",
+  "settingsDiscardBody": "Diese Änderungen wurden noch nicht auf das Funkgerät übertragen.",
+  "settingsDiscard": "Verwerfen",
+  "settingsKeepEditing": "Weiter bearbeiten",
+  "settingsFirmwareUnsupported": "Diese Einstellungen werden von der angeschlossenen Firmware nicht bereitgestellt.",
+  "nodeDetailsResetPath": "Funkpfad zurücksetzen",
+  "nodeDetailsResetPathDescription": "Die nächste Direktnachricht sucht den Funkpfad neu. Der Kontakt bleibt erhalten.",
+  "nodeDetailsResetPathSuccess": "Funkpfad wurde am Gerät zurückgesetzt und überprüft.",
+  "nodeDetailsResetPathFailed": "Zurücksetzen nicht bestätigt. Vor einem erneuten Versuch neu laden. {error}",
+  "runtimeMeshcoreContactsFull": "Der Kontaktspeicher des MeshCore-Geräts ist voll. Neue Kontakte wurden nicht übernommen.",
+  "runtimeMeshcoreContactPathUnverified": "Der Kontaktpfad wurde nicht bestätigt. Kontakt erneut laden.",
+  "runtimeContactPathUnsupported": "Dieses Gerät unterstützt das Zurücksetzen von Kontaktpfaden nicht.",
+  "settingsHelp": "Hilfe",
+  "settingsRefresh": "Aktualisieren",
+  "settingsClose": "Schließen",
+  "settingsGroupMessageTexts": "Nachrichtentexte",
+  "settingsAdditionalOptions": "Weitere Optionen",
+  "settingsDeviceGroups": "Geräteeinstellungen"
+}
