@@ -1,9 +1,8 @@
 # Official Meshtastic protobuf definitions
 
-Only protocol definitions from the official Meshtastic repository are included.
-No implementation, UI, assets, or client library from a Meshtastic app or from
-GroupLead is included. MeshEver's Bluetooth client and session handling are
-independent implementations.
+MeshEver uses the Meshtastic wire protocol to communicate with radios. The 12
+`.proto` files in this directory are an unmodified snapshot from the Meshtastic
+project. MeshEver implements its own Bluetooth client and session handling.
 
 - Source: https://github.com/meshtastic/protobufs
 - Commit: `51028ca5a6945c76d3977c2bb803f9947d319ac5`
@@ -15,8 +14,18 @@ independent implementations.
 - Protobuf compiler: `libprotoc` 31.1 (from `grpcio-tools` 1.80.0)
 - Runtime: Dart `protobuf` 6.x.
 
-The source files in this snapshot carry the repository's GPL-3.0 license;
-the original `LICENSE` is retained verbatim.
+## License and generated files
+
+The schemas retain the [upstream GPL v3 license](LICENSE). For the public release
+on 11 December 2026, Smart PSA included two outputs derived from these schemas:
+
+- The [Dart bindings](../../lib/generated/meshtastic/) generated with `protoc`.
+- The [settings metadata](../../lib/radio/meshtastic_field_metadata.dart) extracted
+  from the protobuf field options, including Meshtastic's labels and descriptions.
+
+Both outputs retain the upstream license. MeshEver’s own code is licensed under
+[AGPL-3.0-only](../../LICENSE). Section 13 of both licenses permits combining
+these parts and distributing the resulting app.
 
 Protocol reference: https://meshtastic.org/docs/development/device/client-api/
 
@@ -94,6 +103,15 @@ Install `protoc` and Dart's `protoc_plugin` 25.1.0, then run:
 python3 third_party/meshtastic/generate.py
 ```
 
-The script accepts `--protoc` and `--plugin` executable paths. The generated
-files are checked in, so neither tool is needed to build the app. `SOURCES.json`
-records SHA-256 checksums of the original definitions and license.
+The script accepts `--protoc` and `--plugin` executable paths. To regenerate the
+settings metadata from the same schemas, run these commands from the repository
+root with the project's Dart SDK:
+
+```sh
+python3 tool/generate_settings_metadata.py
+dart format lib/radio/meshtastic_field_metadata.dart
+```
+
+All generated files are checked in. An ordinary app build can use them directly.
+[SOURCES.json](SOURCES.json) records the upstream commit and SHA-256 checksums
+for all 12 schemas and the license.
